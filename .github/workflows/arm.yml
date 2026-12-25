@@ -1,0 +1,29 @@
+# Test code only: tries the build of the Python package on Windows ARM64. Nothing is released from here.
+name: windows arm64 (test code only)
+on:
+  push:
+    branches: [windows-arm64-test]
+permissions:
+  contents: read
+defaults: { run: { shell: bash, working-directory: port-test } }
+jobs:
+  package:
+    runs-on: windows-11-arm
+    timeout-minutes: 180
+    env: { PYTHONUTF8: '1' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: port-test, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Compiler and Python
+        run: bash .github/setup.sh python
+      - name: rStats.js (licences and fixtures)
+        run: bash .github/rstats-js.sh
+      - run: node tools/build.mjs runtime-test
+      - run: PYTHON_JOBS=$(node -p "Math.max(1, Math.min(4, Math.floor(os.totalmem() / 2 ** 30 / 4)))") node tools/python/build.mjs
+      - run: node tools/python/wheel.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: test-only-not-a-release-windows-arm64, path: port-test/build/python/win-arm64/dist, retention-days: 3 }
