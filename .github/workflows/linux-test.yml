@@ -1,0 +1,161 @@
+# Test code only: tries the build of the C++ port and its Python package on Linux, macOS and Windows. Nothing is
+# released from here.
+name: platform test (test code only)
+on:
+  push:
+    branches: [cpp-linux-test]
+permissions:
+  contents: read
+concurrency:
+  group: platform-test-${{ github.ref }}
+  cancel-in-progress: true
+defaults: { run: { shell: bash, working-directory: port-test } }
+jobs:
+  runtime:
+    name: runtime test, ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: ubuntu-24.04, os: ubuntu-24.04, image: 'ubuntu:24.04' }
+          - { name: linux x86_64 glibc 2.28, os: ubuntu-24.04, image: 'quay.io/pypa/manylinux_2_28_x86_64' }
+          - { name: linux aarch64 glibc 2.28, os: ubuntu-24.04-arm, image: 'quay.io/pypa/manylinux_2_28_aarch64' }
+          - { name: macOS arm64, os: macos-15 }
+          - { name: windows x64, os: windows-2022 }
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.image }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: port-test, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Compiler
+        run: bash .github/setup.sh
+      - name: Runtime test
+        run: node tools/build.mjs runtime-test
+
+  package:
+    name: package, ${{ matrix.name }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: linux-x86_64, os: ubuntu-24.04, image: 'quay.io/pypa/manylinux_2_28_x86_64', jobs: 3 }
+          - { name: linux-aarch64, os: ubuntu-24.04-arm, image: 'quay.io/pypa/manylinux_2_28_aarch64', jobs: 2 }
+          # (3 processors and 7 GB; a part of the build takes up to 2.7 GB)
+          - { name: macos-arm64, os: macos-15, jobs: 2 }
+          - { name: windows-x64, os: windows-2022, jobs: 4 }
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.image }}
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: port-test, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v5
+        if: ${{ !matrix.image }}
+        with: { python-version: '3.11' }
+      # (the wheel of the same sources, already built and tested)
+      - id: made
+        uses: actions/cache@v4
+        with:
+          path: |
+            port-test/build/python/dist
+            port-test/build/python/names.json
+          key: wheel-${{ matrix.name }}-${{ hashFiles('port-test/port/**', 'port-test/third_party/**', 'port-test/tools/build.mjs', 'port-test/tools/python/build.mjs', 'port-test/tools/python/names.mjs', 'port-test/tools/python/wheel.mjs', 'port-test/python/**', 'port-test/.github/setup.sh') }}
+      - name: Compiler and Python
+        if: steps.made.outputs.cache-hit != 'true'
+        run: bash .github/setup.sh python
+      - name: rStats.js 1.49.3 (licences and the fixtures of the tests)
+        if: steps.made.outputs.cache-hit != 'true'
+        run: bash .github/rstats-js.sh
+      - name: Build
+        if: steps.made.outputs.cache-hit != 'true'
+        run: PYTHON_JOBS=${{ matrix.jobs }} node tools/python/build.mjs
+      - name: Tests
+        if: steps.made.outputs.cache-hit != 'true'
+        run: cd python && "$PYTHON" -m pytest -q
+      - name: Wheel, tested in a new environment
+        if: steps.made.outputs.cache-hit != 'true'
+        run: node tools/python/wheel.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-only-not-a-release-${{ matrix.name }}
+          retention-days: 1
+          path: |
+            port-test/build/python/dist
+            port-test/build/python/names.json
+
+  # The wheels on other systems and another Python than those they were made with
+  wheel:
+    name: wheel on ${{ matrix.os }}, Python ${{ matrix.python }}
+    needs: package
+    if: ${{ !cancelled() }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: linux-x86_64, os: ubuntu-24.04, python: '3.14' }
+          - { name: linux-aarch64, os: ubuntu-24.04-arm, python: '3.14' }
+          - { name: macos-arm64, os: macos-26, python: '3.14' }
+          - { name: windows-x64, os: windows-2025, python: '3.14' }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: port-test, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: '${{ matrix.python }}' }
+      - uses: actions/download-artifact@v4
+        with: { name: 'test-only-not-a-release-${{ matrix.name }}', path: port-test/build/python }
+      - run: bash .github/rstats-js.sh
+      - name: Install and test
+        run: |
+          python -m pip install -q build/python/dist/*.whl pytest pandas
+          mkdir -p "$RUNNER_TEMP/away"
+          here=$PWD
+          cd "$RUNNER_TEMP/away"
+          python -c 'import pyrstats as rs; print(rs.__file__)'
+          python -m pytest -q -o pythonpath= -p no:cacheprovider --rootdir "$here/python/tests" "$here/python/tests"
+
+  # The recorded calls of rStats.js's own tests, through the contents of the wheels
+  replay:
+    name: replay ${{ matrix.name }} ${{ matrix.shard }}
+    needs: package
+    if: ${{ !cancelled() }}
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [linux-x86_64, linux-aarch64, macos-arm64, windows-x64]
+        shard: [0, 1, 2, 3]
+        include:
+          - { name: linux-x86_64, os: ubuntu-24.04 }
+          - { name: linux-aarch64, os: ubuntu-24.04-arm }
+          - { name: macos-arm64, os: macos-15 }
+          - { name: windows-x64, os: windows-2022 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: port-test, persist-credentials: false }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - uses: actions/download-artifact@v4
+        with: { name: 'test-only-not-a-release-${{ matrix.name }}', path: port-test/build/python }
+      - name: Replay
+        run: |
+          python -m pip install -q numpy pandas
+          python -m zipfile -e build/python/dist/*.whl python/src
+          python -c 'import sys, tarfile; tarfile.open(sys.argv[1]).extractall("traces", filter="data")' test-traces/traces${{ matrix.shard }}.tar.xz
+          find traces -name '*.jsonl' | wc -l
+          PYTHON=$(python -c 'import sys; print(sys.executable)') REPLAY_JOBS=4 REPLAY_TIMEOUT_MS=300000 node tools/python/check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replay-report-${{ matrix.name }}-${{ matrix.shard }}
+          retention-days: 7
+          path: port-test/build/REPLAY_REPORT-python.md
