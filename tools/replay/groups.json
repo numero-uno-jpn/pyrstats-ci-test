@@ -1,0 +1,15 @@
+{
+  "_comment": "Build groups of the replay harness (tools/replay/groups.mjs). A module belongs to the first group whose entry matches it: an exact module name, or a directory prefix ending in '/'. Each group is compiled as one translation unit with its value-import closure, into build/replay-<group>.exe; the groups build and replay in a pipeline (tools/replay/run.mjs). Keep a group's own modules to about 20-60 so that -g builds stay possible.",
+  "groups": [
+    { "name": "core", "modules": ["internal/", "special/", "linalg/", "numerics/", "optim/", "integrate/", "data/", "distributions/", "random/"] },
+    { "name": "descriptive", "modules": ["descriptive/", "multivariate/", "smoothing/", "plot/"] },
+    { "name": "htest-a", "modules": ["htest/agreement", "htest/ansariTest", "htest/aov", "htest/binomCI", "htest/binomTest", "htest/blandAltman", "htest/blandAltmanMore", "htest/boschlooTest", "htest/brunnerMunzelTest", "htest/chisqTest", "htest/ciCoords", "htest/conoverNemenyi", "htest/cor", "htest/diagnosticTests", "htest/dunnett", "htest/effectSize", "htest/equivalence", "htest/fisherTest", "htest/free1way", "htest/groups", "htest/grubbs", "htest/gsdesign", "htest/iccPsych", "htest/ksTest", "htest/leveneTest", "htest/mantelhaenTest", "htest/mcnemarTest", "htest/mcreg", "htest/multiclassRoc", "htest/multipleComparisons"] },
+    { "name": "htest-b", "modules": ["htest/"] },
+    { "name": "models-mixed", "modules": ["models/glmer", "models/glmerAnova", "models/glmerDeviance", "models/glmerFamily", "models/glmerGradient", "models/glmerStructure", "models/glmerSummary", "models/lmer", "models/lmerAnova", "models/lmerHypotheses", "models/lmerTest", "models/mixedBoot", "models/mixedConfint", "models/mixedDerivatives", "models/mixedDeviance", "models/mixedMinimiser", "models/mixedPredict", "models/mixedSimulate", "models/mixedStructure", "models/kenwardRoger", "models/clmm", "models/gee", "models/frailty", "models/coxme", "models/metaAnalysis"] },
+    { "name": "models-survival", "modules": ["models/coxZph", "models/coxph", "models/coxphResiduals", "models/competingRisks", "models/kaplanMeierUnmerged", "models/penalizedCox", "models/rmst2", "models/survSplit", "models/survfitCoxph", "models/survival", "models/survivalFormula", "models/survreg", "models/tiedTimes"] },
+    { "name": "models-lm", "modules": ["models/"] },
+    { "name": "meta", "modules": ["meta/", "causal/"] },
+    { "name": "timeseries", "modules": ["timeseries/"] },
+    { "name": "io", "modules": ["io/", "format/"] }
+  ]
+}
