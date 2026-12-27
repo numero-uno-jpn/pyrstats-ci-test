@@ -1,0 +1,4 @@
+{
+  global: rstats_*;
+  local: *;
+};

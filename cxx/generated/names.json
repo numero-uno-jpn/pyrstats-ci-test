@@ -1,0 +1,8726 @@
+{
+ "timeseries/forecastUtils/accuracy": {
+  "name": "accuracy",
+  "options": [
+   "frequency",
+   "test"
+  ],
+  "nullable": []
+ },
+ "timeseries/acf/acf": {
+  "name": "acf",
+  "options": [
+   "type",
+   "lagMax",
+   "demean",
+   "naAction",
+   "ci"
+  ],
+  "nullable": []
+ },
+ "timeseries/armaTools/acf2Ar": {
+  "name": "acf2Ar",
+  "options": [],
+  "nullable": []
+ },
+ "plot/models/acfPlotData": {
+  "name": "acfPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "htest/normalityTests/adTest": {
+  "name": "adTest",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/ops/add": {
+  "name": "add",
+  "options": [],
+  "nullable": []
+ },
+ "models/step/add1": {
+  "name": "add1",
+  "options": [
+   "scale",
+   "scope",
+   "test",
+   "k"
+  ],
+  "nullable": []
+ },
+ "descriptive/xtabs/addmargins": {
+  "name": "addmargins",
+  "options": [
+   "margin",
+   "fun",
+   "name"
+  ],
+  "nullable": []
+ },
+ "timeseries/tseries/adfTest": {
+  "name": "adfTest",
+  "options": [
+   "alternative",
+   "k"
+  ],
+  "nullable": []
+ },
+ "data/grouping/aggregate": {
+  "name": "aggregate",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/aovTables/alias": {
+  "name": "alias",
+  "options": [
+   "complete",
+   "partial"
+  ],
+  "nullable": []
+ },
+ "models/anovaSequential/anova": {
+  "name": "anova",
+  "options": [],
+  "nullable": []
+ },
+ "smoothing/loess/anovaLoess": {
+  "name": "anovaLoess",
+  "options": [],
+  "nullable": []
+ },
+ "htest/ansariTest/ansariTest": {
+  "name": "ansariTest",
+  "options": [
+   "alternative",
+   "exact",
+   "confInt",
+   "confLevel",
+   "naAction",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/aov/aov": {
+  "name": "aov",
+  "options": [
+   "weights",
+   "contrasts",
+   "levels",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/aovEz/aovEz": {
+  "name": "aovEz",
+  "options": [
+   "id",
+   "dv",
+   "between",
+   "within",
+   "type",
+   "correction",
+   "es",
+   "observed"
+  ],
+  "nullable": []
+ },
+ "models/anovaSequential/aovSummary": {
+  "name": "aovSummary",
+  "options": [],
+  "nullable": []
+ },
+ "numerics/interp/approx": {
+  "name": "approx",
+  "options": [
+   "xout",
+   "method",
+   "n",
+   "yleft",
+   "yright",
+   "rule",
+   "f",
+   "ties"
+  ],
+  "nullable": []
+ },
+ "timeseries/statsTs/ar": {
+  "name": "ar",
+  "options": [
+   "method",
+   "orderMax",
+   "aic",
+   "demean",
+   "varMethod"
+  ],
+  "nullable": []
+ },
+ "timeseries/arima/arima": {
+  "name": "arima",
+  "options": [
+   "order",
+   "seasonal",
+   "frequency",
+   "xreg",
+   "xregNames",
+   "includeMean",
+   "transformPars",
+   "fixed",
+   "init",
+   "method",
+   "nCond",
+   "kappa",
+   "hessian"
+  ],
+  "nullable": []
+ },
+ "timeseries/statsTs/arima0": {
+  "name": "arima0",
+  "options": [
+   "order",
+   "seasonal",
+   "frequency",
+   "includeMean",
+   "delta"
+  ],
+  "nullable": []
+ },
+ "timeseries/armaTools/arimaSim": {
+  "name": "arimaSim",
+  "options": [
+   "randGen",
+   "sd",
+   "innov",
+   "nStart",
+   "startInnov"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/arimaorder": {
+  "name": "arimaorder",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/armaTools/armaAcf": {
+  "name": "armaAcf",
+  "options": [
+   "lagMax",
+   "pacf"
+  ],
+  "nullable": []
+ },
+ "timeseries/armaTools/armaToMa": {
+  "name": "armaToMa",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/dist/asDist": {
+  "name": "asDist",
+  "options": [
+   "labels",
+   "diag",
+   "upper"
+  ],
+  "nullable": []
+ },
+ "io/haven/asFactor": {
+  "name": "asFactor",
+  "options": [
+   "columns",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/roc/auc": {
+  "name": "auc",
+  "options": [
+   "partialAuc",
+   "focus",
+   "correct"
+  ],
+  "nullable": []
+ },
+ "timeseries/autoArima/autoArima": {
+  "name": "autoArima",
+  "options": [
+   "frequency",
+   "d",
+   "D",
+   "maxP",
+   "maxQ",
+   "maxSeasonalP",
+   "maxSeasonalQ",
+   "maxOrder",
+   "maxD",
+   "maxSeasonalD",
+   "startP",
+   "startQ",
+   "startSeasonalP",
+   "startSeasonalQ",
+   "stationary",
+   "seasonal",
+   "ic",
+   "stepwise",
+   "nmodels",
+   "approximation",
+   "allowdrift",
+   "allowmean",
+   "lambda",
+   "biasadj",
+   "test",
+   "seasonalTest",
+   "alpha",
+   "xreg",
+   "xregNames"
+  ],
+  "nullable": []
+ },
+ "models/splines/backSpline": {
+  "name": "backSpline",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/basic/backsolve": {
+  "name": "backsolve",
+  "options": [
+   "k",
+   "upperTri",
+   "transpose"
+  ],
+  "nullable": []
+ },
+ "causal/balance/balTab": {
+  "name": "balTab",
+  "options": [
+   "match",
+   "weightit",
+   "weights",
+   "estimand",
+   "levels",
+   "binary"
+  ],
+  "nullable": []
+ },
+ "timeseries/kernel/bandwidthKernel": {
+  "name": "bandwidthKernel",
+  "options": [],
+  "nullable": []
+ },
+ "htest/varTest/bartlettTest": {
+  "name": "bartlettTest",
+  "options": [
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "numerics/interp/barylag": {
+  "name": "barylag",
+  "options": [],
+  "nullable": []
+ },
+ "meta/metaextra/baujat": {
+  "name": "baujat",
+  "options": [],
+  "nullable": []
+ },
+ "plot/meta/baujatPlotData": {
+  "name": "baujatPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "special/besselIK/besselI": {
+  "name": "besselI",
+  "options": [
+   "exponScaled"
+  ],
+  "nullable": []
+ },
+ "special/besselJY/besselJ": {
+  "name": "besselJ",
+  "options": [],
+  "nullable": []
+ },
+ "special/besselIK/besselK": {
+  "name": "besselK",
+  "options": [
+   "exponScaled"
+  ],
+  "nullable": []
+ },
+ "special/besselJY/besselY": {
+  "name": "besselY",
+  "options": [],
+  "nullable": []
+ },
+ "special/beta/beta": {
+  "name": "beta",
+  "options": [],
+  "nullable": []
+ },
+ "models/betareg/betareg": {
+  "name": "betareg",
+  "options": [
+   "link",
+   "linkPhi",
+   "type",
+   "weights",
+   "contrasts",
+   "maxit",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/betareg/betaregConfint": {
+  "name": "betaregConfint",
+  "options": [
+   "level"
+  ],
+  "nullable": []
+ },
+ "models/betareg/betaregPredict": {
+  "name": "betaregPredict",
+  "options": [
+   "newdata",
+   "type",
+   "at",
+   "elementwise"
+  ],
+  "nullable": []
+ },
+ "models/betareg/betaregResiduals": {
+  "name": "betaregResiduals",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/betareg/betaregSummary": {
+  "name": "betaregSummary",
+  "options": [],
+  "nullable": []
+ },
+ "htest/binomCI/binomCI": {
+  "name": "binomCI",
+  "options": [
+   "method",
+   "confLevel",
+   "sides"
+  ],
+  "nullable": []
+ },
+ "htest/twoByTwo/binomDiffCI": {
+  "name": "binomDiffCI",
+  "options": [
+   "method",
+   "confLevel",
+   "sides"
+  ],
+  "nullable": []
+ },
+ "htest/equivalence/binomDiffEquivalenceTest": {
+  "name": "binomDiffEquivalenceTest",
+  "options": [
+   "margin",
+   "method",
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/twoByTwo/binomRatioCI": {
+  "name": "binomRatioCI",
+  "options": [
+   "method",
+   "confLevel",
+   "sides"
+  ],
+  "nullable": []
+ },
+ "htest/binomTest/binomTest": {
+  "name": "binomTest",
+  "options": [
+   "p",
+   "alternative",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "plot/multivariate/biplotData": {
+  "name": "biplotData",
+  "options": [
+   "choices",
+   "scale",
+   "pcBiplot",
+   "variableNames"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/bizdays": {
+  "name": "bizdays",
+  "options": [
+   "startYear",
+   "startPeriod",
+   "n",
+   "frequency",
+   "finCenter"
+  ],
+  "nullable": []
+ },
+ "htest/blandAltman/blandAltman": {
+  "name": "blandAltman",
+  "options": [
+   "two",
+   "mode",
+   "confLevel",
+   "ciMethod"
+  ],
+  "nullable": []
+ },
+ "plot/quality/blandAltmanPlotData": {
+  "name": "blandAltmanPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "htest/blandAltmanMore/blandAltmanRegression": {
+  "name": "blandAltmanRegression",
+  "options": [
+   "two",
+   "mode"
+  ],
+  "nullable": []
+ },
+ "htest/blandAltmanMore/blandAltmanRepeated": {
+  "name": "blandAltmanRepeated",
+  "options": [
+   "trueValue",
+   "ySubject",
+   "two",
+   "mode",
+   "method",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "models/mixedBoot/bootMerGlmer": {
+  "name": "bootMerGlmer",
+  "options": [
+   "nsim",
+   "seed",
+   "useU",
+   "reForm",
+   "type"
+  ],
+  "nullable": [
+   "seed",
+   "reForm"
+  ]
+ },
+ "models/mixedBoot/bootMerLmer": {
+  "name": "bootMerLmer",
+  "options": [
+   "nsim",
+   "seed",
+   "useU",
+   "reForm",
+   "type"
+  ],
+  "nullable": [
+   "seed",
+   "reForm"
+  ]
+ },
+ "htest/tostExtra/bootTTOST": {
+  "name": "bootTTOST",
+  "options": [
+   "eqb",
+   "lowEqbound",
+   "highEqbound",
+   "hypothesis",
+   "paired",
+   "varEqual",
+   "alpha",
+   "mu",
+   "eqboundType",
+   "biasCorrection",
+   "rmCorrection",
+   "glass",
+   "R",
+   "bootCi"
+  ],
+  "nullable": []
+ },
+ "htest/boschlooTest/boschlooTest": {
+  "name": "boschlooTest",
+  "options": [
+   "alternative",
+   "tsmethod"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastArima/boxCox": {
+  "name": "boxCox",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastArima/boxCoxLambda": {
+  "name": "boxCoxLambda",
+  "options": [
+   "method",
+   "lower",
+   "upper",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "timeseries/statsTs/boxTest": {
+  "name": "boxTest",
+  "options": [
+   "lag",
+   "type",
+   "fitdf"
+  ],
+  "nullable": []
+ },
+ "plot/distribution/boxplotData": {
+  "name": "boxplotData",
+  "options": [
+   "coef",
+   "doConf",
+   "doOut"
+  ],
+  "nullable": []
+ },
+ "descriptive/boxplotStats/boxplotStats": {
+  "name": "boxplotStats",
+  "options": [
+   "coef",
+   "doConf",
+   "doOut"
+  ],
+  "nullable": []
+ },
+ "htest/brunnerMunzelTest/brunnerMunzelTest": {
+  "name": "brunnerMunzelTest",
+  "options": [
+   "alternative",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "models/splines/bs": {
+  "name": "bs",
+  "options": [
+   "df",
+   "knots",
+   "degree",
+   "intercept",
+   "boundaryKnots",
+   "warnOutside"
+  ],
+  "nullable": []
+ },
+ "models/bradleyterry/btAbilities": {
+  "name": "btAbilities",
+  "options": [],
+  "nullable": []
+ },
+ "models/bradleyterry/btm": {
+  "name": "btm",
+  "options": [
+   "outcome",
+   "player1",
+   "player2",
+   "formula",
+   "predictors",
+   "levels",
+   "contestCovariates",
+   "refcat",
+   "link"
+  ],
+  "nullable": []
+ },
+ "descriptive/density/bwNrd": {
+  "name": "bwNrd",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/density/bwNrd0": {
+  "name": "bwNrd0",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/ca/ca": {
+  "name": "ca",
+  "options": [
+   "nd",
+   "suprow",
+   "supcol"
+  ],
+  "nullable": []
+ },
+ "multivariate/ca/caCoord": {
+  "name": "caCoord",
+  "options": [
+   "type",
+   "dim",
+   "rows",
+   "cols"
+  ],
+  "nullable": []
+ },
+ "multivariate/ca/caSummary": {
+  "name": "caSummary",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/cancor/cancor": {
+  "name": "cancor",
+  "options": [
+   "xcenter",
+   "ycenter",
+   "tol",
+   "xNames",
+   "yNames"
+  ],
+  "nullable": []
+ },
+ "models/carAnova/Anova": {
+  "name": "Anova",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/cbind": {
+  "name": "cbind",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/acf/ccf": {
+  "name": "ccf",
+  "options": [
+   "type",
+   "lagMax",
+   "demean",
+   "naAction",
+   "ci"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/checkresiduals": {
+  "name": "checkresiduals",
+  "options": [
+   "frequency",
+   "df"
+  ],
+  "nullable": []
+ },
+ "htest/chisqTest/chisqTest": {
+  "name": "chisqTest",
+  "options": [
+   "correct",
+   "levels",
+   "p",
+   "rescaleP",
+   "simulatePValue",
+   "B",
+   "nMinus1"
+  ],
+  "nullable": []
+ },
+ "linalg/chol/chol": {
+  "name": "chol",
+  "options": [
+   "pivot",
+   "tol"
+  ],
+  "nullable": []
+ },
+ "linalg/chol/chol2inv": {
+  "name": "chol2inv",
+  "options": [
+   "size"
+  ],
+  "nullable": []
+ },
+ "special/choose/choose": {
+  "name": "choose",
+  "options": [
+   "rCompatible"
+  ],
+  "nullable": []
+ },
+ "htest/rocTest/ciAuc": {
+  "name": "ciAuc",
+  "options": [
+   "confLevel",
+   "method",
+   "bootN",
+   "bootStratified",
+   "partialAuc",
+   "focus",
+   "correct"
+  ],
+  "nullable": []
+ },
+ "htest/ciCoords/ciCoords": {
+  "name": "ciCoords",
+  "options": [
+   "ret",
+   "bestMethod",
+   "bestWeights",
+   "bestPolicy",
+   "confLevel",
+   "bootN",
+   "bootStratified",
+   "input"
+  ],
+  "nullable": []
+ },
+ "htest/ciRoc/ciSe": {
+  "name": "ciSe",
+  "options": [
+   "confLevel",
+   "bootN",
+   "bootStratified"
+  ],
+  "nullable": []
+ },
+ "htest/ciRoc/ciSp": {
+  "name": "ciSp",
+  "options": [
+   "confLevel",
+   "bootN",
+   "bootStratified"
+  ],
+  "nullable": []
+ },
+ "htest/ciRoc/ciThresholds": {
+  "name": "ciThresholds",
+  "options": [
+   "bestMethod",
+   "bestWeights",
+   "confLevel",
+   "bootN",
+   "bootStratified"
+  ],
+  "nullable": []
+ },
+ "multivariate/ckmeans/ckmeans": {
+  "name": "ckmeans",
+  "options": [
+   "y",
+   "method",
+   "estimateK"
+  ],
+  "nullable": []
+ },
+ "multivariate/classIntervals/classIntervals": {
+  "name": "classIntervals",
+  "options": [
+   "style",
+   "intervalClosure",
+   "dataPrecision",
+   "fixedBreaks",
+   "sdM",
+   "thr",
+   "iqrMult",
+   "type",
+   "method",
+   "algorithm",
+   "iterMax",
+   "nstart",
+   "rtimes",
+   "largeN",
+   "sampProp",
+   "warnLargeN",
+   "warnSmallN",
+   "level",
+   "scalest",
+   "gridsize",
+   "rangeX",
+   "truncate",
+   "iterBase",
+   "baseCenters",
+   "hclustMethod"
+  ],
+  "nullable": [
+   "dataPrecision"
+  ]
+ },
+ "models/clm/clm": {
+  "name": "clm",
+  "options": [
+   "scale",
+   "nominal",
+   "link",
+   "threshold",
+   "weights",
+   "start",
+   "contrasts",
+   "levels",
+   "maxIter",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/clm/clmAnova": {
+  "name": "clmAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/clm/clmConfint": {
+  "name": "clmConfint",
+  "options": [
+   "method",
+   "level",
+   "parm"
+  ],
+  "nullable": []
+ },
+ "models/clm/clmConvergence": {
+  "name": "clmConvergence",
+  "options": [],
+  "nullable": []
+ },
+ "models/clm/clmNominalTest": {
+  "name": "clmNominalTest",
+  "options": [
+   "scope"
+  ],
+  "nullable": []
+ },
+ "models/clm/clmPredict": {
+  "name": "clmPredict",
+  "options": [
+   "newdata",
+   "type",
+   "seFit",
+   "interval",
+   "level"
+  ],
+  "nullable": []
+ },
+ "models/clm/clmScaleTest": {
+  "name": "clmScaleTest",
+  "options": [
+   "scope"
+  ],
+  "nullable": []
+ },
+ "models/clm/clmSlice": {
+  "name": "clmSlice",
+  "options": [
+   "parm",
+   "lambda",
+   "grid",
+   "quadApprox"
+  ],
+  "nullable": []
+ },
+ "models/clm/clmSummary": {
+  "name": "clmSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/clm/clmVcov": {
+  "name": "clmVcov",
+  "options": [],
+  "nullable": []
+ },
+ "models/clmm/clmm": {
+  "name": "clmm",
+  "options": [
+   "link",
+   "threshold",
+   "weights",
+   "nAGQ",
+   "start",
+   "contrasts",
+   "levels",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/clmm/clmmAnova": {
+  "name": "clmmAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/clmm/clmmPredict": {
+  "name": "clmmPredict",
+  "options": [
+   "newdata",
+   "type",
+   "conditional"
+  ],
+  "nullable": []
+ },
+ "models/clmm/clmmSummary": {
+  "name": "clmmSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/clmm/clmmVcov": {
+  "name": "clmmVcov",
+  "options": [],
+  "nullable": []
+ },
+ "models/clogit/clogit": {
+  "name": "clogit",
+  "options": [
+   "method",
+   "levels",
+   "confLevel",
+   "control"
+  ],
+  "nullable": []
+ },
+ "multivariate/cmdscale/cmdscale": {
+  "name": "cmdscale",
+  "options": [
+   "k",
+   "add",
+   "xRet"
+  ],
+  "nullable": []
+ },
+ "htest/rankTests/cochranQTest": {
+  "name": "cochranQTest",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "plot/models/coefPlotData": {
+  "name": "coefPlotData",
+  "options": [
+   "level",
+   "intercept"
+  ],
+  "nullable": []
+ },
+ "models/coeftest/coefci": {
+  "name": "coefci",
+  "options": [
+   "parm",
+   "level",
+   "vcov",
+   "df"
+  ],
+  "nullable": []
+ },
+ "models/coeftest/coeftest": {
+  "name": "coeftest",
+  "options": [
+   "vcov",
+   "df"
+  ],
+  "nullable": []
+ },
+ "htest/pwr/cohenES": {
+  "name": "cohenES",
+  "options": [],
+  "nullable": []
+ },
+ "htest/effectSize/cohensD": {
+  "name": "cohensD",
+  "options": [
+   "pooledSd",
+   "mu",
+   "paired",
+   "ci",
+   "alternative",
+   "adjust"
+  ],
+  "nullable": [
+   "ci"
+  ]
+ },
+ "descriptive/missing/completeCases": {
+  "name": "completeCases",
+  "options": [],
+  "nullable": []
+ },
+ "models/concordance/concordance": {
+  "name": "concordance",
+  "options": [
+   "reverse",
+   "weights",
+   "strata"
+  ],
+  "nullable": []
+ },
+ "models/lm/confint": {
+  "name": "confint",
+  "options": [
+   "level"
+  ],
+  "nullable": []
+ },
+ "models/mixedConfint/confintGlmer": {
+  "name": "confintGlmer",
+  "options": [
+   "level",
+   "method",
+   "parm",
+   "signames",
+   "nsim",
+   "bootType",
+   "seed"
+  ],
+  "nullable": [
+   "seed"
+  ]
+ },
+ "models/mixedConfint/confintLmer": {
+  "name": "confintLmer",
+  "options": [
+   "level",
+   "method",
+   "parm",
+   "signames",
+   "nsim",
+   "bootType",
+   "seed"
+  ],
+  "nullable": [
+   "seed"
+  ]
+ },
+ "models/metaAnalysis/confintRma": {
+  "name": "confintRma",
+  "options": [
+   "type",
+   "level"
+  ],
+  "nullable": []
+ },
+ "meta/rmaMvProfile/confintRmaMv": {
+  "name": "confintRmaMv",
+  "options": [
+   "level",
+   "sigma2",
+   "tau2",
+   "rho",
+   "gamma2",
+   "phi"
+  ],
+  "nullable": []
+ },
+ "optim/constrOptim/constrOptim": {
+  "name": "constrOptim",
+  "options": [
+   "grad",
+   "mu",
+   "control",
+   "method",
+   "outerIterations",
+   "outerEps",
+   "hessian"
+  ],
+  "nullable": []
+ },
+ "models/emmeans/contrast": {
+  "name": "contrast",
+  "options": [
+   "by",
+   "adjust",
+   "ref",
+   "reverse",
+   "interaction",
+   "simple",
+   "combine",
+   "exclude",
+   "include"
+  ],
+  "nullable": [
+   "by"
+  ]
+ },
+ "timeseries/fft/convolve": {
+  "name": "convolve",
+  "options": [
+   "conj",
+   "type"
+  ],
+  "nullable": []
+ },
+ "htest/roc/coords": {
+  "name": "coords",
+  "options": [
+   "bestMethod",
+   "bestWeights",
+   "input"
+  ],
+  "nullable": []
+ },
+ "descriptive/cov/cor": {
+  "name": "cor",
+  "options": [
+   "method",
+   "use"
+  ],
+  "nullable": []
+ },
+ "htest/cor/corTest": {
+  "name": "corTest",
+  "options": [
+   "alternative",
+   "exact",
+   "confLevel",
+   "continuity",
+   "method",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/bradleyterry/countsToBinomial": {
+  "name": "countsToBinomial",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/cov/cov": {
+  "name": "cov",
+  "options": [
+   "method",
+   "use"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/cov2cor": {
+  "name": "cov2cor",
+  "options": [],
+  "nullable": []
+ },
+ "htest/rocVar/covRoc": {
+  "name": "covRoc",
+  "options": [
+   "method",
+   "partialAuc",
+   "focus",
+   "correct",
+   "bootN",
+   "bootStratified"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/covWt": {
+  "name": "covWt",
+  "options": [
+   "wt",
+   "cor",
+   "center",
+   "method"
+  ],
+  "nullable": []
+ },
+ "htest/trialSize/coxEquality": {
+  "name": "coxEquality",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/coxEquivalence": {
+  "name": "coxEquivalence",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/coxNis": {
+  "name": "coxNis",
+  "options": [],
+  "nullable": []
+ },
+ "models/coxZph/coxZph": {
+  "name": "coxZph",
+  "options": [
+   "transform",
+   "terms",
+   "collapseTerms",
+   "global"
+  ],
+  "nullable": []
+ },
+ "models/coxme/coxme": {
+  "name": "coxme",
+  "options": [
+   "ties",
+   "weights",
+   "contrasts",
+   "levels",
+   "vfixed",
+   "vinit",
+   "sparse",
+   "control",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/coxme/coxmeAnova": {
+  "name": "coxmeAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/coxme/coxmePredict": {
+  "name": "coxmePredict",
+  "options": [],
+  "nullable": []
+ },
+ "models/coxph/coxph": {
+  "name": "coxph",
+  "options": [
+   "start",
+   "levels",
+   "id",
+   "ties",
+   "weights",
+   "strata",
+   "init",
+   "control",
+   "nocenter",
+   "confLevel",
+   "robust",
+   "cluster"
+  ],
+  "nullable": []
+ },
+ "plot/survival/coxphForestData": {
+  "name": "coxphForestData",
+  "options": [],
+  "nullable": []
+ },
+ "models/coxphResiduals/coxphResiduals": {
+  "name": "coxphResiduals",
+  "options": [
+   "type",
+   "weighted",
+   "collapse"
+  ],
+  "nullable": []
+ },
+ "causal/weightitModels/coxphWeightit": {
+  "name": "coxphWeightit",
+  "options": [
+   "ties",
+   "levels",
+   "weightit",
+   "vcov",
+   "confLevel",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "timeseries/spectrum/cpgram": {
+  "name": "cpgram",
+  "options": [
+   "taper",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "htest/agreement/cronbachAlpha": {
+  "name": "cronbachAlpha",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/basic/crossprod": {
+  "name": "crossprod",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/croston": {
+  "name": "croston",
+  "options": [
+   "h",
+   "alpha",
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/competingRisks/crr": {
+  "name": "crr",
+  "options": [
+   "cov2",
+   "tf",
+   "failcode",
+   "cencode",
+   "gtol",
+   "maxiter",
+   "init",
+   "variance",
+   "confLevel",
+   "names",
+   "cengroup"
+  ],
+  "nullable": []
+ },
+ "models/competingRisks/cuminc": {
+  "name": "cuminc",
+  "options": [
+   "group",
+   "strata",
+   "rho",
+   "cencode",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "plot/survival/cumincPlotData": {
+  "name": "cumincPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/cummax": {
+  "name": "cummax",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/cummin": {
+  "name": "cummin",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/cumprod": {
+  "name": "cumprod",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/cumsum": {
+  "name": "cumsum",
+  "options": [],
+  "nullable": []
+ },
+ "meta/rmaMh/cumulRmaMh": {
+  "name": "cumulRmaMh",
+  "options": [
+   "order"
+  ],
+  "nullable": []
+ },
+ "descriptive/qcc/cusum": {
+  "name": "cusum",
+  "options": [
+   "sizes",
+   "center",
+   "stdDev",
+   "headStart",
+   "decisionInterval",
+   "seShift",
+   "newdata",
+   "newsizes"
+  ],
+  "nullable": []
+ },
+ "plot/quality/cusumPlotData": {
+  "name": "cusumPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/table/cut": {
+  "name": "cut",
+  "options": [
+   "right",
+   "includeLowest"
+  ],
+  "nullable": []
+ },
+ "multivariate/hclust/cutree": {
+  "name": "cutree",
+  "options": [
+   "k",
+   "h"
+  ],
+  "nullable": []
+ },
+ "descriptive/moments/cv": {
+  "name": "cv",
+  "options": [
+   "unbiased",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "models/glmnet/cvGlmnet": {
+  "name": "cvGlmnet",
+  "options": [
+   "foldid",
+   "typeMeasure",
+   "grouped",
+   "keep",
+   "family",
+   "levels",
+   "typeMultinomial",
+   "alpha",
+   "lambda",
+   "nlambda",
+   "lambdaMinRatio",
+   "standardize",
+   "intercept",
+   "weights",
+   "offset",
+   "penaltyFactor",
+   "lowerLimits",
+   "upperLimits",
+   "dfmax",
+   "pmax",
+   "fdev",
+   "devmax",
+   "maxit",
+   "thresh"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/cvLm": {
+  "name": "cvLm",
+  "options": [],
+  "nullable": []
+ },
+ "htest/normalityTests/cvmTest": {
+  "name": "cvmTest",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/arcsine/darcsine": {
+  "name": "darcsine",
+  "options": [
+   "a",
+   "b",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/beta/dbeta": {
+  "name": "dbeta",
+  "options": [
+   "log",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/binomial/dbinom": {
+  "name": "dbinom",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/cauchy/dcauchy": {
+  "name": "dcauchy",
+  "options": [
+   "location",
+   "scale",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/chisq/dchisq": {
+  "name": "dchisq",
+  "options": [
+   "log",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/decompDesign": {
+  "name": "decompDesign",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/statsTs/decompose": {
+  "name": "decompose",
+  "options": [
+   "frequency",
+   "type",
+   "filter"
+  ],
+  "nullable": []
+ },
+ "plot/multivariate/dendrogramData": {
+  "name": "dendrogramData",
+  "options": [
+   "hang"
+  ],
+  "nullable": []
+ },
+ "descriptive/density/density": {
+  "name": "density",
+  "options": [
+   "bw",
+   "adjust",
+   "kernel",
+   "weights",
+   "n",
+   "from",
+   "to",
+   "cut",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "plot/distribution/densityPlotData": {
+  "name": "densityPlotData",
+  "options": [
+   "bw",
+   "adjust",
+   "kernel",
+   "weights",
+   "n",
+   "from",
+   "to",
+   "cut",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "linalg/solve/det": {
+  "name": "det",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/solve/determinant": {
+  "name": "determinant",
+  "options": [
+   "logarithm"
+  ],
+  "nullable": []
+ },
+ "distributions/exponential/dexp": {
+  "name": "dexp",
+  "options": [
+   "rate",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/f/df": {
+  "name": "df",
+  "options": [
+   "log",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "timeseries/kernel/dfKernel": {
+  "name": "dfKernel",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/gamma/dgamma": {
+  "name": "dgamma",
+  "options": [
+   "rate",
+   "scale",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/geometric/dgeom": {
+  "name": "dgeom",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/hypergeometric/dhyper": {
+  "name": "dhyper",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/diag": {
+  "name": "diag",
+  "options": [
+   "nrow",
+   "ncol"
+  ],
+  "nullable": []
+ },
+ "htest/diagnosticTests/diagnosticTests": {
+  "name": "diagnosticTests",
+  "options": [
+   "method",
+   "confLevel",
+   "prevalence"
+  ],
+  "nullable": []
+ },
+ "descriptive/basic/diff": {
+  "name": "diff",
+  "options": [
+   "lag",
+   "differences"
+  ],
+  "nullable": []
+ },
+ "timeseries/statsTs/diffinv": {
+  "name": "diffinv",
+  "options": [
+   "lag",
+   "differences",
+   "xi"
+  ],
+  "nullable": []
+ },
+ "special/psigamma/digamma": {
+  "name": "digamma",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/invgamma/dinvgamma": {
+  "name": "dinvgamma",
+  "options": [
+   "beta",
+   "log"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/discomb": {
+  "name": "discomb",
+  "options": [
+   "inactive",
+   "sep"
+  ],
+  "nullable": []
+ },
+ "multivariate/dist/dist": {
+  "name": "dist",
+  "options": [
+   "method",
+   "p",
+   "diag",
+   "upper",
+   "labels"
+  ],
+  "nullable": []
+ },
+ "distributions/summary/distSummary": {
+  "name": "distSummary",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/ops/divide": {
+  "name": "divide",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/kumaraswamy/dkumar": {
+  "name": "dkumar",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/laplace/dlaplace": {
+  "name": "dlaplace",
+  "options": [
+   "mu",
+   "sigma",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/lognormal/dlnorm": {
+  "name": "dlnorm",
+  "options": [
+   "meanlog",
+   "sdlog",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/logistic/dlogis": {
+  "name": "dlogis",
+  "options": [
+   "location",
+   "scale",
+   "log"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/dmTest": {
+  "name": "dmTest",
+  "options": [
+   "alternative",
+   "h",
+   "power"
+  ],
+  "nullable": []
+ },
+ "distributions/multinomial/dmultinom": {
+  "name": "dmultinom",
+  "options": [
+   "size",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/negbinomial/dnbinom": {
+  "name": "dnbinom",
+  "options": [
+   "prob",
+   "mu",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/normal/dnorm": {
+  "name": "dnorm",
+  "options": [
+   "mean",
+   "sd",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/pareto/dpareto": {
+  "name": "dpareto",
+  "options": [
+   "a",
+   "b",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/poisson/dpois": {
+  "name": "dpois",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "models/step/drop1": {
+  "name": "drop1",
+  "options": [
+   "scale",
+   "scope",
+   "test",
+   "k"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/dscfAllPairsTest": {
+  "name": "dscfAllPairsTest",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "distributions/signrank/dsignrank": {
+  "name": "dsignrank",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/t/dt": {
+  "name": "dt",
+  "options": [
+   "log",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/triangular/dtriang": {
+  "name": "dtriang",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "log"
+  ],
+  "nullable": []
+ },
+ "models/aovTables/dummyCoef": {
+  "name": "dummyCoef",
+  "options": [
+   "useNa",
+   "contrasts"
+  ],
+  "nullable": []
+ },
+ "distributions/uniform/dunif": {
+  "name": "dunif",
+  "options": [
+   "min",
+   "max",
+   "log"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/dunnTest": {
+  "name": "dunnTest",
+  "options": [
+   "method",
+   "altp",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/dunnettTest": {
+  "name": "dunnettTest",
+  "options": [
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "distributions/weibull/dweibull": {
+  "name": "dweibull",
+  "options": [
+   "scale",
+   "log"
+  ],
+  "nullable": []
+ },
+ "distributions/wilcox/dwilcox": {
+  "name": "dwilcox",
+  "options": [
+   "log"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/easter": {
+  "name": "easter",
+  "options": [
+   "startYear",
+   "startPeriod",
+   "n",
+   "frequency",
+   "easterMon"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/easterSunday": {
+  "name": "easterSunday",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/hist/ecdf": {
+  "name": "ecdf",
+  "options": [],
+  "nullable": []
+ },
+ "plot/distribution/ecdfPlotData": {
+  "name": "ecdfPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/eigen/eigen": {
+  "name": "eigen",
+  "options": [
+   "symmetric",
+   "onlyValues"
+  ],
+  "nullable": []
+ },
+ "models/emmeans/emmConfint": {
+  "name": "emmConfint",
+  "options": [
+   "adjust",
+   "by",
+   "df",
+   "sigma",
+   "delta",
+   "type",
+   "null",
+   "level",
+   "side",
+   "biasAdjust",
+   "crossAdjust"
+  ],
+  "nullable": [
+   "by"
+  ]
+ },
+ "plot/emmeans/emmPlotData": {
+  "name": "emmPlotData",
+  "options": [
+   "level",
+   "type",
+   "adjust",
+   "comparisons",
+   "comparisonAdjust",
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "models/emmeans/emmSummary": {
+  "name": "emmSummary",
+  "options": [
+   "infer",
+   "level",
+   "adjust",
+   "by",
+   "type",
+   "null",
+   "side",
+   "delta",
+   "df",
+   "crossAdjust",
+   "biasAdjust",
+   "sigma"
+  ],
+  "nullable": [
+   "by"
+  ]
+ },
+ "models/emmeans/emmTest": {
+  "name": "emmTest",
+  "options": [
+   "joint",
+   "adjust",
+   "by",
+   "df",
+   "sigma",
+   "delta",
+   "type",
+   "null",
+   "level",
+   "side",
+   "biasAdjust",
+   "crossAdjust"
+  ],
+  "nullable": [
+   "by"
+  ]
+ },
+ "models/emmeans/emmeans": {
+  "name": "emmeans",
+  "options": [
+   "by",
+   "weights",
+   "adjust",
+   "at",
+   "covReduce",
+   "covKeep",
+   "nuisance",
+   "wtNuis",
+   "offset",
+   "lmerDf",
+   "df",
+   "type",
+   "regrid",
+   "multName",
+   "mode",
+   "rescale",
+   "nesting",
+   "sigma",
+   "biasAdjust",
+   "multLevs",
+   "counterfactuals"
+  ],
+  "nullable": [
+   "nesting"
+  ]
+ },
+ "plot/emmeans/emmipData": {
+  "name": "emmipData",
+  "options": [
+   "CIs",
+   "level",
+   "at",
+   "nesting",
+   "by",
+   "df",
+   "sigma",
+   "type",
+   "weights",
+   "offset",
+   "mode",
+   "covReduce",
+   "covKeep",
+   "nuisance",
+   "wtNuis",
+   "lmerDf",
+   "regrid",
+   "multName",
+   "rescale",
+   "biasAdjust",
+   "multLevs",
+   "counterfactuals"
+  ],
+  "nullable": [
+   "nesting"
+  ]
+ },
+ "models/emmRma/emmprep": {
+  "name": "emmprep",
+  "options": [
+   "df",
+   "sigma",
+   "measure"
+  ],
+  "nullable": []
+ },
+ "models/emmeans/emtrends": {
+  "name": "emtrends",
+  "options": [
+   "var",
+   "deltaVar",
+   "maxDegree",
+   "by",
+   "weights",
+   "adjust",
+   "at",
+   "covReduce",
+   "covKeep",
+   "nuisance",
+   "wtNuis",
+   "offset",
+   "lmerDf",
+   "df",
+   "type",
+   "regrid",
+   "multName",
+   "mode",
+   "rescale",
+   "nesting",
+   "sigma",
+   "biasAdjust",
+   "multLevs",
+   "counterfactuals"
+  ],
+  "nullable": [
+   "nesting"
+  ]
+ },
+ "htest/sampleSize/epiSsequb": {
+  "name": "epiSsequb",
+  "options": [
+   "n",
+   "power",
+   "r",
+   "type",
+   "nfractional",
+   "alpha",
+   "sidedTest"
+  ],
+  "nullable": [
+   "n",
+   "power"
+  ]
+ },
+ "htest/sampleSize/epiSsequc": {
+  "name": "epiSsequc",
+  "options": [
+   "n",
+   "power",
+   "r",
+   "type",
+   "nfractional",
+   "alpha",
+   "sidedTest"
+  ],
+  "nullable": [
+   "n",
+   "power"
+  ]
+ },
+ "htest/sampleSize/epiSsninfb": {
+  "name": "epiSsninfb",
+  "options": [
+   "n",
+   "power",
+   "r",
+   "type",
+   "nfractional",
+   "alpha",
+   "sidedTest"
+  ],
+  "nullable": [
+   "n",
+   "power"
+  ]
+ },
+ "htest/sampleSize/epiSsninfc": {
+  "name": "epiSsninfc",
+  "options": [
+   "n",
+   "power",
+   "r",
+   "type",
+   "nfractional",
+   "alpha",
+   "sidedTest"
+  ],
+  "nullable": [
+   "n",
+   "power"
+  ]
+ },
+ "htest/sampleSizeExtra/epiSssimpleestb": {
+  "name": "epiSssimpleestb",
+  "options": [
+   "N",
+   "error",
+   "se",
+   "sp",
+   "nfractional",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSizeExtra/epiSssimpleestc": {
+  "name": "epiSssimpleestc",
+  "options": [
+   "N",
+   "error",
+   "nfractional",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSize/epiSssupb": {
+  "name": "epiSssupb",
+  "options": [
+   "n",
+   "power",
+   "r",
+   "type",
+   "nfractional",
+   "alpha",
+   "sidedTest"
+  ],
+  "nullable": [
+   "n",
+   "power"
+  ]
+ },
+ "htest/sampleSize/epiSssupc": {
+  "name": "epiSssupc",
+  "options": [
+   "n",
+   "power",
+   "r",
+   "type",
+   "nfractional",
+   "alpha",
+   "sidedTest"
+  ],
+  "nullable": [
+   "n",
+   "power"
+  ]
+ },
+ "htest/effectSize/epsilonSquared": {
+  "name": "epsilonSquared",
+  "options": [
+   "partial",
+   "ci",
+   "alternative"
+  ],
+  "nullable": [
+   "ci"
+  ]
+ },
+ "special/erf/erf": {
+  "name": "erf",
+  "options": [],
+  "nullable": []
+ },
+ "special/erf/erfc": {
+  "name": "erfc",
+  "options": [],
+  "nullable": []
+ },
+ "special/extra/erfcinv": {
+  "name": "erfcinv",
+  "options": [],
+  "nullable": []
+ },
+ "special/extra/erfinv": {
+  "name": "erfinv",
+  "options": [],
+  "nullable": []
+ },
+ "htest/pwr/esH": {
+  "name": "esH",
+  "options": [],
+  "nullable": []
+ },
+ "htest/pwr/esW1": {
+  "name": "esW1",
+  "options": [],
+  "nullable": []
+ },
+ "htest/pwr/esW2": {
+  "name": "esW2",
+  "options": [],
+  "nullable": []
+ },
+ "models/metaAnalysis/escalc": {
+  "name": "escalc",
+  "options": [
+   "ai",
+   "bi",
+   "ci",
+   "di",
+   "m1i",
+   "sd1i",
+   "n1i",
+   "m2i",
+   "sd2i",
+   "n2i",
+   "ri",
+   "ni",
+   "x1i",
+   "t1i",
+   "x2i",
+   "t2i",
+   "xi",
+   "mi",
+   "ti",
+   "add",
+   "to",
+   "drop00"
+  ],
+  "nullable": []
+ },
+ "htest/effectSize/etaSquared": {
+  "name": "etaSquared",
+  "options": [
+   "generalized",
+   "partial",
+   "ci",
+   "alternative"
+  ],
+  "nullable": [
+   "ci"
+  ]
+ },
+ "timeseries/ets/ets": {
+  "name": "ets",
+  "options": [
+   "frequency",
+   "model",
+   "damped",
+   "alpha",
+   "beta",
+   "gamma",
+   "phi",
+   "additiveOnly",
+   "allowMultiplicativeTrend",
+   "restrict",
+   "ic",
+   "lambda",
+   "biasadj",
+   "nmse",
+   "optCrit"
+  ],
+  "nullable": []
+ },
+ "descriptive/qcc/ewma": {
+  "name": "ewma",
+  "options": [
+   "sizes",
+   "center",
+   "stdDev",
+   "lambda",
+   "nsigmas",
+   "newdata",
+   "newsizes"
+  ],
+  "nullable": []
+ },
+ "plot/quality/ewmaPlotData": {
+  "name": "ewmaPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/qcc/ewmaSmooth": {
+  "name": "ewmaSmooth",
+  "options": [
+   "lambda",
+   "start"
+  ],
+  "nullable": []
+ },
+ "io/readxl/excelSheets": {
+  "name": "excelSheets",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/expm/expm": {
+  "name": "expm",
+  "options": [
+   "method",
+   "order"
+  ],
+  "nullable": []
+ },
+ "models/step/extractAIC": {
+  "name": "extractAIC",
+  "options": [
+   "k",
+   "scale"
+  ],
+  "nullable": []
+ },
+ "descriptive/factanal/factanal": {
+  "name": "factanal",
+  "options": [
+   "covmat",
+   "nObs",
+   "rotation",
+   "scores",
+   "control"
+  ],
+  "nullable": []
+ },
+ "special/choose/factorial": {
+  "name": "factorial",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/fft/fft": {
+  "name": "fft",
+  "options": [
+   "inverse"
+  ],
+  "nullable": []
+ },
+ "descriptive/table/findInterval": {
+  "name": "findInterval",
+  "options": [
+   "rightmostClosed",
+   "allInside",
+   "leftOpen"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/findfrequency": {
+  "name": "findfrequency",
+  "options": [],
+  "nullable": []
+ },
+ "htest/fisherTest/fisherTest": {
+  "name": "fisherTest",
+  "options": [
+   "alternative",
+   "confInt",
+   "confLevel",
+   "or",
+   "simulatePValue",
+   "B",
+   "midp"
+  ],
+  "nullable": []
+ },
+ "descriptive/quantile/fivenum": {
+  "name": "fivenum",
+  "options": [],
+  "nullable": []
+ },
+ "htest/rankTests/flignerTest": {
+  "name": "flignerTest",
+  "options": [
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastDispatch/forecast": {
+  "name": "forecast",
+  "options": [
+   "h",
+   "level",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastArima/forecastArima": {
+  "name": "forecastArima",
+  "options": [
+   "order",
+   "seasonal",
+   "frequency",
+   "xreg",
+   "xregNames",
+   "includeMean",
+   "includeDrift",
+   "includeConstant",
+   "lambda",
+   "biasadj",
+   "method"
+  ],
+  "nullable": []
+ },
+ "timeseries/ets/forecastEts": {
+  "name": "forecastEts",
+  "options": [
+   "h",
+   "level",
+   "npaths",
+   "seed",
+   "biasadj"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastArima/forecastFromArima": {
+  "name": "forecastFromArima",
+  "options": [
+   "h",
+   "level",
+   "xreg",
+   "biasadj"
+  ],
+  "nullable": []
+ },
+ "plot/models/forecastPlotData": {
+  "name": "forecastPlotData",
+  "options": [
+   "start",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastDispatch/forecastStlm": {
+  "name": "forecastStlm",
+  "options": [
+   "h",
+   "level"
+  ],
+  "nullable": []
+ },
+ "plot/meta/forestPlotData": {
+  "name": "forestPlotData",
+  "options": [
+   "labels",
+   "level",
+   "transform",
+   "common",
+   "random",
+   "prediction"
+  ],
+  "nullable": []
+ },
+ "format/index/format": {
+  "name": "format",
+  "options": [
+   "locale",
+   "as",
+   "digits",
+   "full",
+   "explain",
+   "exponentiate",
+   "backtransf"
+  ],
+  "nullable": []
+ },
+ "linalg/basic/forwardsolve": {
+  "name": "forwardsolve",
+  "options": [
+   "k",
+   "upperTri",
+   "transpose"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/fourier": {
+  "name": "fourier",
+  "options": [
+   "frequency",
+   "K",
+   "n",
+   "h"
+  ],
+  "nullable": []
+ },
+ "htest/conoverNemenyi/frdAllPairsConoverTest": {
+  "name": "frdAllPairsConoverTest",
+  "options": [
+   "pAdjustMethod",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/conoverNemenyi/frdAllPairsNemenyiTest": {
+  "name": "frdAllPairsNemenyiTest",
+  "options": [],
+  "nullable": []
+ },
+ "htest/conoverNemenyi/frdManyOneNemenyiTest": {
+  "name": "frdManyOneNemenyiTest",
+  "options": [
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/free1way/free1way": {
+  "name": "free1way",
+  "options": [
+   "levels",
+   "blocks",
+   "event",
+   "weights",
+   "link",
+   "mu",
+   "exact",
+   "nbins",
+   "MPL_Jeffreys",
+   "B"
+  ],
+  "nullable": []
+ },
+ "htest/free1way/free1wayConfint": {
+  "name": "free1wayConfint",
+  "options": [
+   "test",
+   "level",
+   "what"
+  ],
+  "nullable": []
+ },
+ "htest/free1way/free1waySummary": {
+  "name": "free1waySummary",
+  "options": [
+   "test",
+   "alternative"
+  ],
+  "nullable": []
+ },
+ "htest/rankTests/friedmanTest": {
+  "name": "friedmanTest",
+  "options": [
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "descriptive/dataFrames/fromRows": {
+  "name": "fromRows",
+  "options": [
+   "columns"
+  ],
+  "nullable": []
+ },
+ "descriptive/xtabs/ftable": {
+  "name": "ftable",
+  "options": [
+   "rowVars",
+   "colVars"
+  ],
+  "nullable": []
+ },
+ "plot/meta/funnelPlotData": {
+  "name": "funnelPlotData",
+  "options": [
+   "level",
+   "reference",
+   "contours",
+   "contourCentre",
+   "n"
+  ],
+  "nullable": []
+ },
+ "htest/tableTests/gTest": {
+  "name": "gTest",
+  "options": [
+   "correct",
+   "p",
+   "rescaleP"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/gamesHowellTest": {
+  "name": "gamesHowellTest",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "special/gamma/gamma": {
+  "name": "gamma",
+  "options": [],
+  "nullable": []
+ },
+ "special/extra/gammainc": {
+  "name": "gammainc",
+  "options": [],
+  "nullable": []
+ },
+ "models/gee/geeAnova": {
+  "name": "geeAnova",
+  "options": [
+   "coefficients",
+   "fittedValues",
+   "linearPredictors",
+   "residuals",
+   "pearsonResiduals",
+   "covariance",
+   "modelCovariance",
+   "independenceCovariance",
+   "alpha",
+   "scale",
+   "iterations",
+   "converged",
+   "family",
+   "link",
+   "corstr",
+   "stdErr",
+   "columnNames",
+   "rows",
+   "clusterIds",
+   "waves",
+   "warnings",
+   "model",
+   "formulaState",
+   "naAction",
+   "dataUsage",
+   "test"
+  ],
+  "nullable": []
+ },
+ "models/gee/geePredict": {
+  "name": "geePredict",
+  "options": [
+   "newdata",
+   "type",
+   "newoffset"
+  ],
+  "nullable": []
+ },
+ "models/gee/geeQIC": {
+  "name": "geeQIC",
+  "options": [],
+  "nullable": []
+ },
+ "models/gee/geeSummary": {
+  "name": "geeSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/gee/geeVcov": {
+  "name": "geeVcov",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/gee/geeglm": {
+  "name": "geeglm",
+  "options": [
+   "id",
+   "waves",
+   "family",
+   "levels",
+   "link",
+   "corstr",
+   "std.err",
+   "zcor",
+   "weights",
+   "offset",
+   "scale.fix",
+   "scale.value",
+   "epsilon",
+   "maxit",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "meta/genq/genqInterval": {
+  "name": "genqInterval",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/moments/geometricMean": {
+  "name": "geometricMean",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "models/selfStart/getInitial": {
+  "name": "getInitial",
+  "options": [],
+  "nullable": []
+ },
+ "random/rng/getRandomSeed": {
+  "name": "getRandomSeed",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/kappa/ginv": {
+  "name": "ginv",
+  "options": [
+   "tol"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/glhtDunnett": {
+  "name": "glhtDunnett",
+  "options": [
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/glm/glm": {
+  "name": "glm",
+  "options": [
+   "family",
+   "levels",
+   "link",
+   "weights",
+   "offset",
+   "start",
+   "epsilon",
+   "maxit",
+   "intercept",
+   "naAction",
+   "contrasts"
+  ],
+  "nullable": []
+ },
+ "models/glmAnova/glmAnova": {
+  "name": "glmAnova",
+  "options": [
+   "test",
+   "dispersion"
+  ],
+  "nullable": []
+ },
+ "models/glmConfint/glmConfint": {
+  "name": "glmConfint",
+  "options": [
+   "parm",
+   "level",
+   "test"
+  ],
+  "nullable": []
+ },
+ "models/glm/glmCooksDistance": {
+  "name": "glmCooksDistance",
+  "options": [
+   "dispersion"
+  ],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmCovratio": {
+  "name": "glmCovratio",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmDfbeta": {
+  "name": "glmDfbeta",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmDfbetas": {
+  "name": "glmDfbetas",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmDffits": {
+  "name": "glmDffits",
+  "options": [],
+  "nullable": []
+ },
+ "models/glm/glmHatvalues": {
+  "name": "glmHatvalues",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmInfluence": {
+  "name": "glmInfluence",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmInfluenceMeasures": {
+  "name": "glmInfluenceMeasures",
+  "options": [],
+  "nullable": []
+ },
+ "models/glmNb/glmNb": {
+  "name": "glmNb",
+  "options": [
+   "start",
+   "link",
+   "levels",
+   "weights",
+   "offset",
+   "intercept",
+   "naAction",
+   "initTheta",
+   "maxit",
+   "contrasts"
+  ],
+  "nullable": []
+ },
+ "models/glmNb/glmNbAnova": {
+  "name": "glmNbAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/glm/glmPredict": {
+  "name": "glmPredict",
+  "options": [
+   "newdata",
+   "newoffset",
+   "type",
+   "dispersion"
+  ],
+  "nullable": []
+ },
+ "models/glm/glmResiduals": {
+  "name": "glmResiduals",
+  "options": [],
+  "nullable": []
+ },
+ "models/glm/glmRstandard": {
+  "name": "glmRstandard",
+  "options": [
+   "type",
+   "dispersion"
+  ],
+  "nullable": []
+ },
+ "models/influenceMeasures/glmRstudent": {
+  "name": "glmRstudent",
+  "options": [],
+  "nullable": []
+ },
+ "models/glm/glmSummary": {
+  "name": "glmSummary",
+  "options": [
+   "dispersion"
+  ],
+  "nullable": []
+ },
+ "causal/weightitModels/glmWeightit": {
+  "name": "glmWeightit",
+  "options": [
+   "family",
+   "levels",
+   "weightit",
+   "vcov",
+   "confLevel",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/glmer/glmer": {
+  "name": "glmer",
+  "options": [
+   "family",
+   "link",
+   "weights",
+   "offset",
+   "nAGQ",
+   "start",
+   "contrasts",
+   "levels",
+   "subset",
+   "control",
+   "mustart",
+   "etastart",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/glmerAnova/glmerAnova": {
+  "name": "glmerAnova",
+  "options": [
+   "refit",
+   "names"
+  ],
+  "nullable": []
+ },
+ "models/mixedPredict/glmerPredict": {
+  "name": "glmerPredict",
+  "options": [
+   "newdata",
+   "reForm",
+   "allowNewLevels",
+   "randomOnly",
+   "type",
+   "seFit",
+   "newoffset"
+  ],
+  "nullable": [
+   "reForm"
+  ]
+ },
+ "models/glmerSummary/glmerSummary": {
+  "name": "glmerSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/glmnet/glmnet": {
+  "name": "glmnet",
+  "options": [
+   "family",
+   "levels",
+   "typeMultinomial",
+   "alpha",
+   "lambda",
+   "nlambda",
+   "lambdaMinRatio",
+   "standardize",
+   "intercept",
+   "weights",
+   "offset",
+   "penaltyFactor",
+   "lowerLimits",
+   "upperLimits",
+   "dfmax",
+   "pmax",
+   "fdev",
+   "devmax",
+   "maxit",
+   "thresh"
+  ],
+  "nullable": []
+ },
+ "models/glmnet/glmnetCoef": {
+  "name": "glmnetCoef",
+  "options": [],
+  "nullable": []
+ },
+ "models/glmnet/glmnetPredict": {
+  "name": "glmnetPredict",
+  "options": [
+   "s",
+   "type",
+   "offset"
+  ],
+  "nullable": []
+ },
+ "htest/tableTests/goodmanKruskalGamma": {
+  "name": "goodmanKruskalGamma",
+  "options": [
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "numerics/deriv/grad": {
+  "name": "grad",
+  "options": [
+   "method",
+   "eps",
+   "d",
+   "zeroTol",
+   "r"
+  ],
+  "nullable": []
+ },
+ "htest/grubbs/grubbsTest": {
+  "name": "grubbsTest",
+  "options": [
+   "type",
+   "opposite",
+   "twoSided"
+  ],
+  "nullable": []
+ },
+ "htest/gsdesign/gsdesignBinomial": {
+  "name": "gsdesignBinomial",
+  "options": [
+   "pooledVariance",
+   "CPS",
+   "r",
+   "sigLevel",
+   "power",
+   "deltaEb",
+   "deltaFb",
+   "alternative"
+  ],
+  "nullable": []
+ },
+ "htest/gsdesign/gsdesignNormal": {
+  "name": "gsdesignNormal",
+  "options": [
+   "sd",
+   "r",
+   "sigLevel",
+   "power",
+   "deltaEb",
+   "deltaFb",
+   "alternative"
+  ],
+  "nullable": []
+ },
+ "htest/gsdesign/gsdesignSurvival": {
+  "name": "gsdesignSurvival",
+  "options": [
+   "r",
+   "sigLevel",
+   "power",
+   "deltaEb",
+   "deltaFb",
+   "alternative"
+  ],
+  "nullable": []
+ },
+ "multivariate/hclust/hclust": {
+  "name": "hclust",
+  "options": [
+   "method",
+   "members"
+  ],
+  "nullable": []
+ },
+ "htest/effectSize/hedgesG": {
+  "name": "hedgesG",
+  "options": [
+   "ci",
+   "mu",
+   "paired",
+   "pooledSd",
+   "alternative"
+  ],
+  "nullable": [
+   "ci"
+  ]
+ },
+ "numerics/interp/hermiteInterp": {
+  "name": "hermiteInterp",
+  "options": [],
+  "nullable": []
+ },
+ "numerics/deriv/hessian": {
+  "name": "hessian",
+  "options": [
+   "method",
+   "eps",
+   "d",
+   "zeroTol",
+   "r"
+  ],
+  "nullable": []
+ },
+ "meta/metagen/heterogeneityIntervals": {
+  "name": "heterogeneityIntervals",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/hist/hist": {
+  "name": "hist",
+  "options": [
+   "breaks",
+   "right",
+   "includeLowest"
+  ],
+  "nullable": []
+ },
+ "plot/distribution/histPlotData": {
+  "name": "histPlotData",
+  "options": [
+   "breaks",
+   "right",
+   "includeLowest"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/holt": {
+  "name": "holt",
+  "options": [
+   "h",
+   "level",
+   "damped",
+   "exponential",
+   "initial"
+  ],
+  "nullable": []
+ },
+ "timeseries/holtWinters/holtWinters": {
+  "name": "holtWinters",
+  "options": [
+   "frequency",
+   "alpha",
+   "beta",
+   "gamma",
+   "seasonal",
+   "startPeriods",
+   "lStart",
+   "bStart",
+   "sStart"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/hw": {
+  "name": "hw",
+  "options": [
+   "frequency",
+   "h",
+   "level",
+   "seasonal",
+   "damped",
+   "initial"
+  ],
+  "nullable": []
+ },
+ "htest/agreement/icc": {
+  "name": "icc",
+  "options": [
+   "model",
+   "type",
+   "unit",
+   "r0",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "numerics/integrate/integrate": {
+  "name": "integrate",
+  "options": [
+   "subdivisions",
+   "relTol",
+   "absTol",
+   "stopOnError"
+  ],
+  "nullable": []
+ },
+ "models/splines/interpSpline": {
+  "name": "interpSpline",
+  "options": [
+   "bSpline"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastArima/invBoxCox": {
+  "name": "invBoxCox",
+  "options": [
+   "biasadj",
+   "fvar"
+  ],
+  "nullable": []
+ },
+ "descriptive/quantile/IQR": {
+  "name": "IQR",
+  "options": [
+   "type",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "multivariate/isoMDS/isoMDS": {
+  "name": "isoMDS",
+  "options": [
+   "k",
+   "y",
+   "maxit",
+   "tol",
+   "p"
+  ],
+  "nullable": []
+ },
+ "smoothing/ksmooth/isoreg": {
+  "name": "isoreg",
+  "options": [],
+  "nullable": []
+ },
+ "numerics/deriv/jacobian": {
+  "name": "jacobian",
+  "options": [
+   "method",
+   "eps",
+   "d",
+   "zeroTol",
+   "r"
+  ],
+  "nullable": []
+ },
+ "timeseries/tseries/jarqueBeraTest": {
+  "name": "jarqueBeraTest",
+  "options": [],
+  "nullable": []
+ },
+ "causal/moderation/johnsonNeyman": {
+  "name": "johnsonNeyman",
+  "options": [
+   "pred",
+   "modx",
+   "alpha",
+   "robust"
+  ],
+  "nullable": []
+ },
+ "models/emmeans/jointTests": {
+  "name": "jointTests",
+  "options": [
+   "by",
+   "showconf",
+   "at",
+   "covReduce",
+   "covKeep",
+   "nuisance",
+   "wtNuis",
+   "offset",
+   "lmerDf",
+   "df",
+   "type",
+   "regrid",
+   "multName",
+   "mode",
+   "rescale",
+   "nesting",
+   "sigma",
+   "biasAdjust",
+   "multLevs",
+   "counterfactuals"
+  ],
+  "nullable": [
+   "nesting"
+  ]
+ },
+ "htest/trendTests/jonckheereTest": {
+  "name": "jonckheereTest",
+  "options": [
+   "alternative",
+   "exact",
+   "variant",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "timeseries/kalman/kalmanForecast": {
+  "name": "kalmanForecast",
+  "options": [
+   "update"
+  ],
+  "nullable": []
+ },
+ "timeseries/kalman/kalmanLike": {
+  "name": "kalmanLike",
+  "options": [
+   "nit",
+   "update"
+  ],
+  "nullable": []
+ },
+ "timeseries/kalman/kalmanRun": {
+  "name": "kalmanRun",
+  "options": [
+   "nit",
+   "update"
+  ],
+  "nullable": []
+ },
+ "timeseries/kalman/kalmanSmooth": {
+  "name": "kalmanSmooth",
+  "options": [
+   "nit"
+  ],
+  "nullable": []
+ },
+ "linalg/kappa/kappa": {
+  "name": "kappa",
+  "options": [
+   "exact",
+   "norm",
+   "method",
+   "triangular",
+   "uplo",
+   "invZ"
+  ],
+  "nullable": []
+ },
+ "htest/agreement/kappa2": {
+  "name": "kappa2",
+  "options": [
+   "weight",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/agreement/kappamFleiss": {
+  "name": "kappamFleiss",
+  "options": [
+   "exact"
+  ],
+  "nullable": []
+ },
+ "htest/scheffe/kendallW": {
+  "name": "kendallW",
+  "options": [
+   "correct"
+  ],
+  "nullable": []
+ },
+ "models/kenwardRoger/kenwardRoger": {
+  "name": "kenwardRoger",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/kernel/kernapply": {
+  "name": "kernapply",
+  "options": [
+   "circular"
+  ],
+  "nullable": []
+ },
+ "timeseries/kernel/kernel": {
+  "name": "kernel",
+  "options": [
+   "m",
+   "r",
+   "name"
+  ],
+  "nullable": []
+ },
+ "timeseries/kernel/kernelCoefficients": {
+  "name": "kernelCoefficients",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/kernel/kernelValue": {
+  "name": "kernelValue",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/kmeans/kmeans": {
+  "name": "kmeans",
+  "options": [
+   "algorithm",
+   "iterMax",
+   "nstart"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastArima/kpssPValue": {
+  "name": "kpssPValue",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastArima/kpssStatistic": {
+  "name": "kpssStatistic",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/tseries/kpssTest": {
+  "name": "kpssTest",
+  "options": [
+   "null",
+   "lshort"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/kronecker": {
+  "name": "kronecker",
+  "options": [],
+  "nullable": []
+ },
+ "htest/rankTests/kruskalTest": {
+  "name": "kruskalTest",
+  "options": [
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "htest/ksTest/ksTest": {
+  "name": "ksTest",
+  "options": [
+   "alternative",
+   "exact",
+   "naAction",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "smoothing/ksmooth/ksmooth": {
+  "name": "ksmooth",
+  "options": [
+   "kernel",
+   "bandwidth",
+   "rangeX",
+   "nPoints",
+   "xPoints"
+  ],
+  "nullable": []
+ },
+ "descriptive/moments/kurtosis": {
+  "name": "kurtosis",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "htest/conoverNemenyi/kwAllPairsConoverTest": {
+  "name": "kwAllPairsConoverTest",
+  "options": [
+   "pAdjustMethod",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/kwAllPairsDunnTest": {
+  "name": "kwAllPairsDunnTest",
+  "options": [
+   "pAdjustMethod",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/conoverNemenyi/kwAllPairsNemenyiTest": {
+  "name": "kwAllPairsNemenyiTest",
+  "options": [
+   "dist",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/conoverNemenyi/kwManyOneConoverTest": {
+  "name": "kwManyOneConoverTest",
+  "options": [
+   "alternative",
+   "pAdjustMethod",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/kwManyOneDunnTest": {
+  "name": "kwManyOneDunnTest",
+  "options": [
+   "pAdjustMethod",
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "plot/meta/labbePlotData": {
+  "name": "labbePlotData",
+  "options": [
+   "flip",
+   "plim"
+  ],
+  "nullable": []
+ },
+ "special/beta/lbeta": {
+  "name": "lbeta",
+  "options": [],
+  "nullable": []
+ },
+ "htest/tableTests/lblTest": {
+  "name": "lblTest",
+  "options": [
+   "alternative",
+   "rowScores",
+   "colScores"
+  ],
+  "nullable": []
+ },
+ "special/choose/lchoose": {
+  "name": "lchoose",
+  "options": [
+   "rCompatible"
+  ],
+  "nullable": []
+ },
+ "multivariate/lda/lda": {
+  "name": "lda",
+  "options": [
+   "method",
+   "prior",
+   "tol",
+   "CV",
+   "xNames",
+   "groupLevels",
+   "levels",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "multivariate/lda/ldaPredict": {
+  "name": "ldaPredict",
+  "options": [
+   "method",
+   "newdata",
+   "prior",
+   "dimen"
+  ],
+  "nullable": []
+ },
+ "meta/rmaMh/leave1outRmaMh": {
+  "name": "leave1outRmaMh",
+  "options": [],
+  "nullable": []
+ },
+ "htest/leveneTest/leveneTest": {
+  "name": "leveneTest",
+  "options": [
+   "center"
+  ],
+  "nullable": []
+ },
+ "special/choose/lfactorial": {
+  "name": "lfactorial",
+  "options": [],
+  "nullable": []
+ },
+ "special/gamma/lgamma": {
+  "name": "lgamma",
+  "options": [],
+  "nullable": []
+ },
+ "special/log1p/lgamma1p": {
+  "name": "lgamma1p",
+  "options": [],
+  "nullable": []
+ },
+ "htest/normalityTests/lillieTest": {
+  "name": "lillieTest",
+  "options": [],
+  "nullable": []
+ },
+ "models/tukeyEda/line": {
+  "name": "line",
+  "options": [
+   "iter"
+  ],
+  "nullable": []
+ },
+ "models/lm/lm": {
+  "name": "lm",
+  "options": [
+   "intercept",
+   "weights",
+   "naAction",
+   "contrasts",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/lmInfluence/lmCooksDistance": {
+  "name": "lmCooksDistance",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/lmCovratio": {
+  "name": "lmCovratio",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/lmDfbeta": {
+  "name": "lmDfbeta",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/lmDfbetas": {
+  "name": "lmDfbetas",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/lmDffits": {
+  "name": "lmDffits",
+  "options": [],
+  "nullable": []
+ },
+ "plot/models/lmDiagnosticsData": {
+  "name": "lmDiagnosticsData",
+  "options": [
+   "idN",
+   "cookLevels",
+   "span"
+  ],
+  "nullable": []
+ },
+ "models/lmInfluence/lmHatvalues": {
+  "name": "lmHatvalues",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/lmInfluence": {
+  "name": "lmInfluence",
+  "options": [],
+  "nullable": []
+ },
+ "models/influenceMeasures/lmInfluenceMeasures": {
+  "name": "lmInfluenceMeasures",
+  "options": [],
+  "nullable": []
+ },
+ "models/lmInfluence/lmRstandard": {
+  "name": "lmRstandard",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/lmInfluence/lmRstudent": {
+  "name": "lmRstudent",
+  "options": [],
+  "nullable": []
+ },
+ "causal/weightitModels/lmWeightit": {
+  "name": "lmWeightit",
+  "options": [
+   "weightit",
+   "vcov",
+   "confLevel",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/lmer/lmer": {
+  "name": "lmer",
+  "options": [
+   "REML",
+   "contrasts",
+   "levels",
+   "weights",
+   "offset",
+   "subset",
+   "control",
+   "start",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/lmerAnova/lmerAnova": {
+  "name": "lmerAnova",
+  "options": [
+   "type",
+   "ddf",
+   "refit",
+   "names"
+  ],
+  "nullable": []
+ },
+ "models/lmerTest/lmerContest": {
+  "name": "lmerContest",
+  "options": [
+   "rhs",
+   "joint",
+   "confint",
+   "level",
+   "ddf"
+  ],
+  "nullable": []
+ },
+ "models/mixedPredict/lmerPredict": {
+  "name": "lmerPredict",
+  "options": [
+   "newdata",
+   "reForm",
+   "allowNewLevels",
+   "randomOnly",
+   "type",
+   "seFit",
+   "newoffset"
+  ],
+  "nullable": [
+   "reForm"
+  ]
+ },
+ "models/lmerStep/lmerStep": {
+  "name": "lmerStep",
+  "options": [
+   "alphaRandom",
+   "alphaFixed",
+   "reduceRandom",
+   "reduceFixed",
+   "keep"
+  ],
+  "nullable": []
+ },
+ "models/lmerTest/lmerSummary": {
+  "name": "lmerSummary",
+  "options": [
+   "ddf"
+  ],
+  "nullable": []
+ },
+ "format/de/localeDe": {
+  "name": "localeDe",
+  "options": [],
+  "nullable": []
+ },
+ "format/locale/localeEn": {
+  "name": "localeEn",
+  "options": [],
+  "nullable": []
+ },
+ "format/es/localeEs": {
+  "name": "localeEs",
+  "options": [],
+  "nullable": []
+ },
+ "format/fr/localeFr": {
+  "name": "localeFr",
+  "options": [],
+  "nullable": []
+ },
+ "format/ja/localeJa": {
+  "name": "localeJa",
+  "options": [],
+  "nullable": []
+ },
+ "format/ko/localeKo": {
+  "name": "localeKo",
+  "options": [],
+  "nullable": []
+ },
+ "format/pt/localePt": {
+  "name": "localePt",
+  "options": [],
+  "nullable": []
+ },
+ "format/zh/localeZh": {
+  "name": "localeZh",
+  "options": [],
+  "nullable": []
+ },
+ "smoothing/loess/loess": {
+  "name": "loess",
+  "options": [
+   "span",
+   "enpTarget",
+   "degree",
+   "parametric",
+   "dropSquare",
+   "normalize",
+   "family",
+   "weights",
+   "surface",
+   "statistics",
+   "traceHat",
+   "cell",
+   "iterations",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "smoothing/loess/loessSmooth": {
+  "name": "loessSmooth",
+  "options": [
+   "span",
+   "degree",
+   "family",
+   "evaluation"
+  ],
+  "nullable": []
+ },
+ "special/log1p/log1mexp": {
+  "name": "log1mexp",
+  "options": [],
+  "nullable": []
+ },
+ "special/log1p/log1pexp": {
+  "name": "log1pexp",
+  "options": [],
+  "nullable": []
+ },
+ "special/log1p/log1pmx": {
+  "name": "log1pmx",
+  "options": [],
+  "nullable": []
+ },
+ "htest/tostExtra/logTOST": {
+  "name": "logTOST",
+  "options": [
+   "eqb",
+   "hypothesis",
+   "paired",
+   "varEqual",
+   "alpha",
+   "null"
+  ],
+  "nullable": []
+ },
+ "models/loglin/loglin": {
+  "name": "loglin",
+  "options": [
+   "start",
+   "eps",
+   "iter"
+  ],
+  "nullable": []
+ },
+ "models/loglin/loglm": {
+  "name": "loglm",
+  "options": [
+   "start",
+   "eps",
+   "iter",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/loglin/loglmAnova": {
+  "name": "loglmAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/loglin/loglmResiduals": {
+  "name": "loglmResiduals",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "descriptive/lowess/lowess": {
+  "name": "lowess",
+  "options": [
+   "f",
+   "iter",
+   "delta"
+  ],
+  "nullable": []
+ },
+ "models/lmerStep/lsMeans": {
+  "name": "lsMeans",
+  "options": [
+   "which",
+   "pairwise",
+   "ddf",
+   "level"
+  ],
+  "nullable": []
+ },
+ "linalg/lu/lu": {
+  "name": "lu",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/ma": {
+  "name": "ma",
+  "options": [
+   "centre"
+  ],
+  "nullable": []
+ },
+ "descriptive/quantile/mad": {
+  "name": "mad",
+  "options": [
+   "center",
+   "constant",
+   "low",
+   "high",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/mahalanobis": {
+  "name": "mahalanobis",
+  "options": [
+   "inverted"
+  ],
+  "nullable": []
+ },
+ "timeseries/kalman/makeArima": {
+  "name": "makeArima",
+  "options": [
+   "kappa",
+   "ssInit"
+  ],
+  "nullable": []
+ },
+ "multivariate/manova/manova": {
+  "name": "manova",
+  "options": [
+   "tol",
+   "singularResiduals",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "multivariate/manova/manovaSummary": {
+  "name": "manovaSummary",
+  "options": [
+   "tol",
+   "intercept"
+  ],
+  "nullable": []
+ },
+ "htest/mantelhaenTest/mantelhaenTest": {
+  "name": "mantelhaenTest",
+  "options": [
+   "alternative",
+   "correct",
+   "exact",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/manyOneUTest": {
+  "name": "manyOneUTest",
+  "options": [
+   "pAdjustMethod",
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "descriptive/xtabs/marginTable": {
+  "name": "marginTable",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/ops/matMul": {
+  "name": "matMul",
+  "options": [],
+  "nullable": []
+ },
+ "causal/match/match": {
+  "name": "match",
+  "options": [
+   "estimand",
+   "levels",
+   "M",
+   "caliper"
+  ],
+  "nullable": []
+ },
+ "causal/balance/matchWeights": {
+  "name": "matchWeights",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/ops/matrix": {
+  "name": "matrix",
+  "options": [
+   "nrow",
+   "ncol",
+   "byrow"
+  ],
+  "nullable": []
+ },
+ "models/mauchly/mauchlyTest": {
+  "name": "mauchlyTest",
+  "options": [
+   "group",
+   "idata",
+   "M",
+   "X"
+  ],
+  "nullable": []
+ },
+ "htest/trialSize/mcnemarSampleSize": {
+  "name": "mcnemarSampleSize",
+  "options": [],
+  "nullable": []
+ },
+ "htest/mcnemarTest/mcnemarTest": {
+  "name": "mcnemarTest",
+  "options": [
+   "correct",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/mcreg/mcreg": {
+  "name": "mcreg",
+  "options": [
+   "methodReg",
+   "methodCi",
+   "methodBootstrapCi",
+   "errorRatio",
+   "confLevel",
+   "slopeMeasure",
+   "nsamples",
+   "nnested",
+   "rngSeed",
+   "iterMax",
+   "threshold",
+   "naRm",
+   "nBins"
+  ],
+  "nullable": []
+ },
+ "descriptive/basic/mean": {
+  "name": "mean",
+  "options": [
+   "trim",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "descriptive/moments/meanAD": {
+  "name": "meanAD",
+  "options": [
+   "center"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/meanf": {
+  "name": "meanf",
+  "options": [
+   "h",
+   "level"
+  ],
+  "nullable": []
+ },
+ "descriptive/basic/median": {
+  "name": "median",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "descriptive/qccTools/medianChart": {
+  "name": "medianChart",
+  "options": [],
+  "nullable": []
+ },
+ "causal/mediate/mediate": {
+  "name": "mediate",
+  "options": [
+   "treat",
+   "mediator",
+   "treatValue",
+   "controlValue",
+   "covariates",
+   "sims",
+   "boot",
+   "bootCiType",
+   "confLevel",
+   "robustSE"
+  ],
+  "nullable": []
+ },
+ "causal/mediationProcedures/mediationMonteCarlo": {
+  "name": "mediationMonteCarlo",
+  "options": [
+   "nmc",
+   "confLevel",
+   "treat",
+   "mediator"
+  ],
+  "nullable": []
+ },
+ "models/tukeyEda/medpolish": {
+  "name": "medpolish",
+  "options": [
+   "eps",
+   "maxiter",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "descriptive/dataFrames/merge": {
+  "name": "merge",
+  "options": [
+   "by",
+   "byX",
+   "byY",
+   "all",
+   "allX",
+   "allY",
+   "sort",
+   "suffixes"
+  ],
+  "nullable": []
+ },
+ "meta/metaextra/metaSubgroup": {
+  "name": "metaSubgroup",
+  "options": [
+   "level",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "tauCommon"
+  ],
+  "nullable": []
+ },
+ "meta/metaextra/metabias": {
+  "name": "metabias",
+  "options": [
+   "method",
+   "counts"
+  ],
+  "nullable": []
+ },
+ "meta/metabin/metabin": {
+  "name": "metabin",
+  "options": [
+   "sm",
+   "method",
+   "incr",
+   "methodIncr",
+   "allstudies",
+   "MHexact",
+   "QCochrane",
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metacont": {
+  "name": "metacont",
+  "options": [
+   "sm",
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metacor": {
+  "name": "metacor",
+  "options": [
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "sm"
+  ],
+  "nullable": []
+ },
+ "meta/metaextra/metacum": {
+  "name": "metacum",
+  "options": [
+   "level",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "pooled"
+  ],
+  "nullable": []
+ },
+ "meta/metagen/metagen": {
+  "name": "metagen",
+  "options": [
+   "sm",
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metainc": {
+  "name": "metainc",
+  "options": [
+   "sm",
+   "method",
+   "incr",
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat"
+  ],
+  "nullable": []
+ },
+ "meta/metaextra/metainf": {
+  "name": "metainf",
+  "options": [
+   "level",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "pooled"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metamean": {
+  "name": "metamean",
+  "options": [
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "nullEffect",
+   "sm"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metaprop": {
+  "name": "metaprop",
+  "options": [
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "nullEffect",
+   "sm",
+   "incr"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metapropGlmm": {
+  "name": "metapropGlmm",
+  "options": [
+   "level",
+   "studlab",
+   "methodRandomCi",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat"
+  ],
+  "nullable": []
+ },
+ "meta/metaother/metarate": {
+  "name": "metarate",
+  "options": [
+   "studlab",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "nullEffect",
+   "sm",
+   "incr"
+  ],
+  "nullable": []
+ },
+ "meta/metaextra/metareg": {
+  "name": "metareg",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/arima/minRootModulus": {
+  "name": "minRootModulus",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/mjca/mjca": {
+  "name": "mjca",
+  "options": [
+   "lambda",
+   "nd",
+   "supcol",
+   "subsetcat",
+   "reti",
+   "ps"
+  ],
+  "nullable": []
+ },
+ "models/mle/mle": {
+  "name": "mle",
+  "options": [
+   "start",
+   "fixed",
+   "lower",
+   "upper",
+   "method",
+   "control",
+   "nobs"
+  ],
+  "nullable": []
+ },
+ "models/mle/mleConfint": {
+  "name": "mleConfint",
+  "options": [
+   "parm",
+   "level",
+   "method"
+  ],
+  "nullable": []
+ },
+ "models/mle/mleProfile": {
+  "name": "mleProfile",
+  "options": [
+   "which",
+   "maxsteps",
+   "alpha",
+   "zmax",
+   "del"
+  ],
+  "nullable": []
+ },
+ "models/mle/mleSummary": {
+  "name": "mleSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/modelMatrix/modelMatrix": {
+  "name": "modelMatrix",
+  "options": [
+   "contrasts",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/aovTables/modelTables": {
+  "name": "modelTables",
+  "options": [
+   "type",
+   "se",
+   "cterms"
+  ],
+  "nullable": []
+ },
+ "causal/mediationProcedures/moderatedMediation": {
+  "name": "moderatedMediation",
+  "options": [
+   "moderator",
+   "treatValue",
+   "controlValue",
+   "wLow",
+   "wHigh",
+   "method",
+   "nmc",
+   "sims",
+   "confLevel",
+   "robustSE",
+   "treat",
+   "mediator"
+  ],
+  "nullable": []
+ },
+ "descriptive/moments/modes": {
+  "name": "modes",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/monthdays": {
+  "name": "monthdays",
+  "options": [
+   "startYear",
+   "startPeriod",
+   "n",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "htest/rankTests/moodTest": {
+  "name": "moodTest",
+  "options": [
+   "alternative",
+   "naAction",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "descriptive/qccTools/mqcc": {
+  "name": "mqcc",
+  "options": [
+   "type",
+   "center",
+   "cov",
+   "predLimits",
+   "newdata",
+   "confidenceLevel"
+  ],
+  "nullable": []
+ },
+ "timeseries/stl/mstl": {
+  "name": "mstl",
+  "options": [
+   "frequency",
+   "sWindow",
+   "robust"
+  ],
+  "nullable": []
+ },
+ "htest/multiclassRoc/multiclassRoc": {
+  "name": "multiclassRoc",
+  "options": [
+   "levels",
+   "direction"
+  ],
+  "nullable": []
+ },
+ "models/multinom/multinom": {
+  "name": "multinom",
+  "options": [
+   "weights",
+   "decay",
+   "levels",
+   "contrasts",
+   "maxit",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/multinom/multinomAnova": {
+  "name": "multinomAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/multinom/multinomConfint": {
+  "name": "multinomConfint",
+  "options": [
+   "level"
+  ],
+  "nullable": []
+ },
+ "models/multinom/multinomPredict": {
+  "name": "multinomPredict",
+  "options": [
+   "newdata",
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/multinom/multinomSummary": {
+  "name": "multinomSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/multinom/multinomVcov": {
+  "name": "multinomVcov",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/ops/multiply": {
+  "name": "multiply",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/fft/mvfft": {
+  "name": "mvfft",
+  "options": [
+   "inverse"
+  ],
+  "nullable": []
+ },
+ "random/mvrnorm/mvrnorm": {
+  "name": "mvrnorm",
+  "options": [
+   "tol"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/naInterp": {
+  "name": "naInterp",
+  "options": [
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "timeseries/structTS/naKalman": {
+  "name": "naKalman",
+  "options": [
+   "type",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "descriptive/missing/naOmit": {
+  "name": "naOmit",
+  "options": [],
+  "nullable": []
+ },
+ "models/naAction/naResid": {
+  "name": "naResid",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/naive": {
+  "name": "naive",
+  "options": [
+   "h",
+   "level"
+  ],
+  "nullable": []
+ },
+ "multivariate/naiveBayes/naiveBayes": {
+  "name": "naiveBayes",
+  "options": [
+   "laplace",
+   "levels",
+   "naAction",
+   "names"
+  ],
+  "nullable": []
+ },
+ "multivariate/naiveBayes/naiveBayesPredict": {
+  "name": "naiveBayesPredict",
+  "options": [
+   "type",
+   "threshold",
+   "eps"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastArima/ndiffs": {
+  "name": "ndiffs",
+  "options": [
+   "alpha",
+   "test",
+   "type",
+   "maxD"
+  ],
+  "nullable": []
+ },
+ "models/glmNb/negativeBinomial": {
+  "name": "negativeBinomial",
+  "options": [],
+  "nullable": []
+ },
+ "meta/netmeta/netcomb": {
+  "name": "netcomb",
+  "options": [
+   "inactive",
+   "sep"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/netconnection": {
+  "name": "netconnection",
+  "options": [],
+  "nullable": []
+ },
+ "plot/meta/netgraphData": {
+  "name": "netgraphData",
+  "options": [],
+  "nullable": []
+ },
+ "meta/netmeta/netleague": {
+  "name": "netleague",
+  "options": [
+   "random",
+   "digits",
+   "bracket",
+   "separator",
+   "exponentiate"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/netmeasures": {
+  "name": "netmeasures",
+  "options": [
+   "random"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/netmeta": {
+  "name": "netmeta",
+  "options": [
+   "referenceGroup",
+   "level",
+   "levelMa",
+   "levelPredict",
+   "tau2",
+   "sm"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/netposet": {
+  "name": "netposet",
+  "options": [],
+  "nullable": []
+ },
+ "meta/netmeta/netrank": {
+  "name": "netrank",
+  "options": [
+   "random",
+   "smallValues"
+  ],
+  "nullable": []
+ },
+ "meta/netmeta/netsplit": {
+  "name": "netsplit",
+  "options": [],
+  "nullable": []
+ },
+ "random/streams/nextRNGStream": {
+  "name": "nextRNGStream",
+  "options": [],
+  "nullable": []
+ },
+ "random/streams/nextRNGSubStream": {
+  "name": "nextRNGSubStream",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/fft/nextn": {
+  "name": "nextn",
+  "options": [],
+  "nullable": []
+ },
+ "smoothing/smoothSpline/nknotsSmspl": {
+  "name": "nknotsSmspl",
+  "options": [],
+  "nullable": []
+ },
+ "optim/nlm/nlm": {
+  "name": "nlm",
+  "options": [
+   "hessian",
+   "typsize",
+   "fscale",
+   "ndigit",
+   "gradtol",
+   "stepmax",
+   "steptol",
+   "iterlim"
+  ],
+  "nullable": []
+ },
+ "optim/nlminb/nlminb": {
+  "name": "nlminb",
+  "options": [
+   "gradient",
+   "hessian",
+   "scale",
+   "control",
+   "lower",
+   "upper"
+  ],
+  "nullable": []
+ },
+ "models/nls/nls": {
+  "name": "nls",
+  "options": [
+   "start",
+   "algorithm",
+   "weights",
+   "lower",
+   "upper",
+   "control",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/nls/nlsAnova": {
+  "name": "nlsAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/nls/nlsConfint": {
+  "name": "nlsConfint",
+  "options": [
+   "method",
+   "level",
+   "parm"
+  ],
+  "nullable": []
+ },
+ "models/nls/nlsPredict": {
+  "name": "nlsPredict",
+  "options": [
+   "newdata"
+  ],
+  "nullable": []
+ },
+ "models/nls/nlsSummary": {
+  "name": "nlsSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/nls/nlsVcov": {
+  "name": "nlsVcov",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/norm/norm": {
+  "name": "norm",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/splines/ns": {
+  "name": "ns",
+  "options": [
+   "df",
+   "intercept",
+   "knots",
+   "boundaryKnots"
+  ],
+  "nullable": []
+ },
+ "timeseries/stl/nsdiffs": {
+  "name": "nsdiffs",
+  "options": [
+   "frequency",
+   "test",
+   "maxD"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSize/numDEpi": {
+  "name": "numDEpi",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "descriptive/qccTools/ocCurves": {
+  "name": "ocCurves",
+  "options": [
+   "n",
+   "c",
+   "nsigmas"
+  ],
+  "nullable": []
+ },
+ "timeseries/stl/ocsbCritical": {
+  "name": "ocsbCritical",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/stl/ocsbTest": {
+  "name": "ocsbTest",
+  "options": [
+   "frequency",
+   "maxlag",
+   "lagMethod"
+  ],
+  "nullable": []
+ },
+ "htest/twoByTwo/oddsRatio": {
+  "name": "oddsRatio",
+  "options": [
+   "method",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "numerics/ode/ode": {
+  "name": "ode",
+  "options": [
+   "method"
+  ],
+  "nullable": []
+ },
+ "descriptive/omega/omega": {
+  "name": "omega",
+  "options": [
+   "nfactors",
+   "covmat"
+  ],
+  "nullable": []
+ },
+ "htest/effectSize/omegaSquared": {
+  "name": "omegaSquared",
+  "options": [
+   "partial",
+   "ci",
+   "alternative"
+  ],
+  "nullable": [
+   "ci"
+  ]
+ },
+ "htest/onewayTest/onewayTest": {
+  "name": "onewayTest",
+  "options": [
+   "varEqual",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "optim/optim/optim": {
+  "name": "optim",
+  "options": [
+   "gr",
+   "method",
+   "lower",
+   "upper",
+   "hessian",
+   "control"
+  ],
+  "nullable": []
+ },
+ "optim/optim/optimHess": {
+  "name": "optimHess",
+  "options": [
+   "maxit",
+   "reltol",
+   "abstol",
+   "parscale",
+   "fnscale",
+   "ndeps",
+   "alpha",
+   "beta",
+   "gamma",
+   "type",
+   "lmm",
+   "factr",
+   "pgtol",
+   "temp",
+   "tmax"
+  ],
+  "nullable": []
+ },
+ "numerics/integrate/optimize": {
+  "name": "optimize",
+  "options": [
+   "maximum",
+   "tol"
+  ],
+  "nullable": []
+ },
+ "plot/ordinal/ordinalProbData": {
+  "name": "ordinalProbData",
+  "options": [
+   "at",
+   "n",
+   "from",
+   "to",
+   "type",
+   "level"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/outer": {
+  "name": "outer",
+  "options": [],
+  "nullable": []
+ },
+ "htest/pAdjust/pAdjust": {
+  "name": "pAdjust",
+  "options": [
+   "method",
+   "n"
+  ],
+  "nullable": []
+ },
+ "meta/genq/pWeightedChisq": {
+  "name": "pWeightedChisq",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/acf/pacf": {
+  "name": "pacf",
+  "options": [
+   "lagMax",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "htest/rankTests/pageTest": {
+  "name": "pageTest",
+  "options": [
+   "alternative",
+   "levels",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/emmeans/pairs": {
+  "name": "pairs",
+  "options": [
+   "reverse",
+   "adjust",
+   "by",
+   "include",
+   "exclude",
+   "ref",
+   "simple",
+   "combine"
+  ],
+  "nullable": [
+   "by"
+  ]
+ },
+ "meta/netmeta/pairwise": {
+  "name": "pairwise",
+  "options": [
+   "sm",
+   "incr"
+  ],
+  "nullable": []
+ },
+ "htest/pairwise/pairwisePropTest": {
+  "name": "pairwisePropTest",
+  "options": [
+   "pAdjustMethod",
+   "correct"
+  ],
+  "nullable": []
+ },
+ "htest/pairwise/pairwiseTTest": {
+  "name": "pairwiseTTest",
+  "options": [
+   "poolSd",
+   "paired",
+   "pAdjustMethod",
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/pairwise/pairwiseWilcoxTest": {
+  "name": "pairwiseWilcoxTest",
+  "options": [
+   "pAdjustMethod",
+   "alternative",
+   "levels",
+   "confLevel",
+   "correct",
+   "mu",
+   "paired",
+   "exact",
+   "tolRoot",
+   "digitsRank"
+  ],
+  "nullable": [
+   "exact"
+  ]
+ },
+ "distributions/arcsine/parcsine": {
+  "name": "parcsine",
+  "options": [
+   "a",
+   "b",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "descriptive/qccTools/paretoChart": {
+  "name": "paretoChart",
+  "options": [],
+  "nullable": []
+ },
+ "htest/agreement/partialR": {
+  "name": "partialR",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/beta/pbeta": {
+  "name": "pbeta",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/binomial/pbinom": {
+  "name": "pbinom",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/birthday/pbirthday": {
+  "name": "pbirthday",
+  "options": [
+   "classes",
+   "coincident",
+   "exact"
+  ],
+  "nullable": []
+ },
+ "distributions/bvnorm/pbvnorm": {
+  "name": "pbvnorm",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/cauchy/pcauchy": {
+  "name": "pcauchy",
+  "options": [
+   "location",
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/chisq/pchisq": {
+  "name": "pchisq",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "htest/normalityTests/pearsonTest": {
+  "name": "pearsonTest",
+  "options": [
+   "nClasses",
+   "adjust"
+  ],
+  "nullable": []
+ },
+ "models/splines/periodicSpline": {
+  "name": "periodicSpline",
+  "options": [
+   "period",
+   "ord"
+  ],
+  "nullable": []
+ },
+ "special/extra/perm": {
+  "name": "perm",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/exponential/pexp": {
+  "name": "pexp",
+  "options": [
+   "rate",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/f/pf": {
+  "name": "pf",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/gamma/pgamma": {
+  "name": "pgamma",
+  "options": [
+   "rate",
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/geometric/pgeom": {
+  "name": "pgeom",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "htest/grubbs/pgrubbs": {
+  "name": "pgrubbs",
+  "options": [],
+  "nullable": []
+ },
+ "htest/sampleSize/ph2simon": {
+  "name": "ph2simon",
+  "options": [
+   "nmax"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSize/ph2single": {
+  "name": "ph2single",
+  "options": [
+   "nsoln",
+   "nmax"
+  ],
+  "nullable": []
+ },
+ "distributions/hypergeometric/phyper": {
+  "name": "phyper",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/invgamma/pinvgamma": {
+  "name": "pinvgamma",
+  "options": [
+   "beta",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "descriptive/pivot/pivotLonger": {
+  "name": "pivotLonger",
+  "options": [
+   "cols",
+   "namesTo",
+   "namesPrefix",
+   "namesSep",
+   "namesPattern",
+   "namesTransform",
+   "valuesTo",
+   "valuesDropNa",
+   "colsVary",
+   "onWarning"
+  ],
+  "nullable": []
+ },
+ "descriptive/pivot/pivotWider": {
+  "name": "pivotWider",
+  "options": [
+   "namesFrom",
+   "valuesFrom",
+   "idCols",
+   "namesPrefix",
+   "namesSep",
+   "namesSort",
+   "namesVary",
+   "valuesFill",
+   "valuesFn"
+  ],
+  "nullable": [
+   "valuesFill"
+  ]
+ },
+ "distributions/kumaraswamy/pkumar": {
+  "name": "pkumar",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/laplace/plaplace": {
+  "name": "plaplace",
+  "options": [
+   "mu",
+   "sigma",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/lognormal/plnorm": {
+  "name": "plnorm",
+  "options": [
+   "meanlog",
+   "sdlog",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/logistic/plogis": {
+  "name": "plogis",
+  "options": [
+   "location",
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/mvt/pmvnorm": {
+  "name": "pmvnorm",
+  "options": [
+   "corr",
+   "sigma",
+   "abseps",
+   "maxpts"
+  ],
+  "nullable": []
+ },
+ "distributions/mvt/pmvt": {
+  "name": "pmvt",
+  "options": [
+   "corr",
+   "sigma",
+   "abseps",
+   "maxpts"
+  ],
+  "nullable": []
+ },
+ "distributions/negbinomial/pnbinom": {
+  "name": "pnbinom",
+  "options": [
+   "prob",
+   "mu",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/normal/pnorm": {
+  "name": "pnorm",
+  "options": [
+   "mean",
+   "sd",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "timeseries/tseries/poTest": {
+  "name": "poTest",
+  "options": [
+   "demean",
+   "lshort"
+  ],
+  "nullable": []
+ },
+ "htest/poissonTest/poissonTest": {
+  "name": "poissonTest",
+  "options": [
+   "T",
+   "r",
+   "alternative",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "models/polr/polr": {
+  "name": "polr",
+  "options": [
+   "method",
+   "weights",
+   "offset",
+   "start",
+   "contrasts",
+   "levels",
+   "maxit",
+   "reltol",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/polr/polrAnova": {
+  "name": "polrAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/polr/polrConfint": {
+  "name": "polrConfint",
+  "options": [
+   "method",
+   "level",
+   "parm"
+  ],
+  "nullable": []
+ },
+ "models/polr/polrPredict": {
+  "name": "polrPredict",
+  "options": [
+   "newdata",
+   "rowNames",
+   "type"
+  ],
+  "nullable": []
+ },
+ "models/polr/polrSummary": {
+  "name": "polrSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/polr/polrVcov": {
+  "name": "polrVcov",
+  "options": [],
+  "nullable": []
+ },
+ "models/splines/polySpline": {
+  "name": "polySpline",
+  "options": [],
+  "nullable": []
+ },
+ "htest/polycor/polychor": {
+  "name": "polychor",
+  "options": [
+   "ML",
+   "stdErr"
+  ],
+  "nullable": []
+ },
+ "numerics/polyroot/polyroot": {
+  "name": "polyroot",
+  "options": [],
+  "nullable": []
+ },
+ "htest/polycor/polyserial": {
+  "name": "polyserial",
+  "options": [
+   "ML",
+   "stdErr"
+  ],
+  "nullable": []
+ },
+ "htest/power/powerAnovaTest": {
+  "name": "powerAnovaTest",
+  "options": [
+   "groups",
+   "n",
+   "betweenVar",
+   "withinVar",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "groups",
+   "n",
+   "betweenVar",
+   "withinVar",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/sampleSize/powerCT": {
+  "name": "powerCT",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSize/powerEpi": {
+  "name": "powerEpi",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSizeExtra/powerEpiInt": {
+  "name": "powerEpiInt",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/free1way/powerFree1wayTest": {
+  "name": "powerFree1wayTest",
+  "options": [
+   "mu",
+   "sigLevel",
+   "power",
+   "alternative",
+   "prob",
+   "allocRatio",
+   "blocks",
+   "strataRatio",
+   "delta",
+   "link"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSize/powerPaired2x2": {
+  "name": "powerPaired2x2",
+  "options": [
+   "sigLevel",
+   "alternative",
+   "strict",
+   "nullOddsRatio",
+   "errbound",
+   "tsmethod"
+  ],
+  "nullable": []
+ },
+ "htest/power/powerPropTest": {
+  "name": "powerPropTest",
+  "options": [
+   "n",
+   "p1",
+   "p2",
+   "sigLevel",
+   "power",
+   "alternative",
+   "strict",
+   "tol"
+  ],
+  "nullable": [
+   "n",
+   "p1",
+   "p2",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/rocVar/powerRocTest": {
+  "name": "powerRocTest",
+  "options": [
+   "auc",
+   "ncontrols",
+   "ncases",
+   "sigLevel",
+   "power",
+   "kappa",
+   "alternative",
+   "method",
+   "bootN",
+   "bootStratified",
+   "partialAuc",
+   "focus",
+   "correct"
+  ],
+  "nullable": [
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/sampleSizeExtra/powerStratify": {
+  "name": "powerStratify",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/power/powerTTest": {
+  "name": "powerTTest",
+  "options": [
+   "n",
+   "delta",
+   "sd",
+   "sigLevel",
+   "power",
+   "type",
+   "alternative",
+   "strict",
+   "tol"
+  ],
+  "nullable": [
+   "n",
+   "delta",
+   "sd",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "descriptive/powerTransform/powerTransform": {
+  "name": "powerTransform",
+  "options": [
+   "family",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "timeseries/tseries/ppTest": {
+  "name": "ppTest",
+  "options": [
+   "alternative",
+   "type",
+   "lshort"
+  ],
+  "nullable": []
+ },
+ "distributions/pareto/ppareto": {
+  "name": "ppareto",
+  "options": [
+   "a",
+   "b",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "descriptive/qq/ppoints": {
+  "name": "ppoints",
+  "options": [
+   "a"
+  ],
+  "nullable": []
+ },
+ "distributions/poisson/ppois": {
+  "name": "ppois",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "smoothing/ppr/ppr": {
+  "name": "ppr",
+  "options": [
+   "nterms",
+   "maxTerms",
+   "optlevel",
+   "smMethod",
+   "bass",
+   "span",
+   "df",
+   "gcvpen",
+   "weights"
+  ],
+  "nullable": []
+ },
+ "smoothing/ppr/pprPredict": {
+  "name": "pprPredict",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/lu/prcomp": {
+  "name": "prcomp",
+  "options": [
+   "center",
+   "scale",
+   "rank",
+   "tol"
+  ],
+  "nullable": []
+ },
+ "models/lm/predict": {
+  "name": "predict",
+  "options": [
+   "interval",
+   "level"
+  ],
+  "nullable": []
+ },
+ "timeseries/statsTs/predictAr": {
+  "name": "predictAr",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/arima/predictArima": {
+  "name": "predictArima",
+  "options": [
+   "newxreg",
+   "sigma2"
+  ],
+  "nullable": []
+ },
+ "models/splines/predictBasis": {
+  "name": "predictBasis",
+  "options": [],
+  "nullable": []
+ },
+ "models/competingRisks/predictCrr": {
+  "name": "predictCrr",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/holtWinters/predictHoltWinters": {
+  "name": "predictHoltWinters",
+  "options": [
+   "nAhead",
+   "predictionInterval",
+   "level"
+  ],
+  "nullable": []
+ },
+ "smoothing/loess/predictLoess": {
+  "name": "predictLoess",
+  "options": [
+   "se"
+  ],
+  "nullable": []
+ },
+ "models/metaAnalysis/predictRma": {
+  "name": "predictRma",
+  "options": [
+   "newmods",
+   "predtype",
+   "level"
+  ],
+  "nullable": []
+ },
+ "meta/rmaRobust/predictRmaMv": {
+  "name": "predictRmaMv",
+  "options": [
+   "newmods",
+   "tau2Levels",
+   "gamma2Levels",
+   "level",
+   "robust"
+  ],
+  "nullable": []
+ },
+ "smoothing/smoothSpline/predictSmoothSpline": {
+  "name": "predictSmoothSpline",
+  "options": [
+   "deriv"
+  ],
+  "nullable": []
+ },
+ "models/splines/predictSpline": {
+  "name": "predictSpline",
+  "options": [
+   "deriv"
+  ],
+  "nullable": []
+ },
+ "plot/models/predictionBandData": {
+  "name": "predictionBandData",
+  "options": [
+   "level"
+  ],
+  "nullable": []
+ },
+ "descriptive/hist/pretty": {
+  "name": "pretty",
+  "options": [
+   "n",
+   "minN",
+   "shrinkSml",
+   "highUBias",
+   "u5Bias"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/princomp": {
+  "name": "princomp",
+  "options": [
+   "cor",
+   "covmat",
+   "scores"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/princompPredict": {
+  "name": "princompPredict",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/princomp/princompSummary": {
+  "name": "princompSummary",
+  "options": [],
+  "nullable": []
+ },
+ "format/index/print": {
+  "name": "print",
+  "options": [
+   "locale",
+   "as",
+   "digits",
+   "full",
+   "explain",
+   "exponentiate",
+   "backtransf"
+  ],
+  "nullable": []
+ },
+ "descriptive/qccTools/processCapability": {
+  "name": "processCapability",
+  "options": [
+   "target",
+   "stdDev",
+   "nsigmas",
+   "confidenceLevel"
+  ],
+  "nullable": []
+ },
+ "descriptive/basic/prod": {
+  "name": "prod",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "meta/rmaMvProfile/profileRmaMv": {
+  "name": "profileRmaMv",
+  "options": [
+   "xlim",
+   "steps",
+   "sigma2",
+   "tau2",
+   "rho",
+   "gamma2",
+   "phi"
+  ],
+  "nullable": []
+ },
+ "models/aovTables/proj": {
+  "name": "proj",
+  "options": [
+   "onedf",
+   "unweightedScale"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/promax": {
+  "name": "promax",
+  "options": [
+   "m"
+  ],
+  "nullable": []
+ },
+ "descriptive/xtabs/propTable": {
+  "name": "propTable",
+  "options": [],
+  "nullable": []
+ },
+ "htest/propTest/propTest": {
+  "name": "propTest",
+  "options": [
+   "p",
+   "alternative",
+   "confLevel",
+   "correct"
+  ],
+  "nullable": []
+ },
+ "htest/trendTests/propTrendTest": {
+  "name": "propTrendTest",
+  "options": [],
+  "nullable": []
+ },
+ "models/rlm/psiBisquare": {
+  "name": "psiBisquare",
+  "options": [
+   "deriv",
+   "c"
+  ],
+  "nullable": []
+ },
+ "models/rlm/psiHampel": {
+  "name": "psiHampel",
+  "options": [
+   "deriv",
+   "a",
+   "b",
+   "c"
+  ],
+  "nullable": []
+ },
+ "models/rlm/psiHuber": {
+  "name": "psiHuber",
+  "options": [
+   "deriv",
+   "k"
+  ],
+  "nullable": []
+ },
+ "special/psigamma/psigamma": {
+  "name": "psigamma",
+  "options": [
+   "rCompatible"
+  ],
+  "nullable": []
+ },
+ "distributions/signrank/psignrank": {
+  "name": "psignrank",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/smirnov/psmirnov": {
+  "name": "psmirnov",
+  "options": [
+   "z",
+   "alternative",
+   "exact",
+   "simulate",
+   "B",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "htest/iccPsych/ICC": {
+  "name": "ICC",
+  "options": [
+   "alpha",
+   "confLevel",
+   "lmer"
+  ],
+  "nullable": []
+ },
+ "distributions/t/pt": {
+  "name": "pt",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/triangular/ptriang": {
+  "name": "ptriang",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/tukey/ptukey": {
+  "name": "ptukey",
+  "options": [
+   "nranges",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/uniform/punif": {
+  "name": "punif",
+  "options": [
+   "min",
+   "max",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/weibull/pweibull": {
+  "name": "pweibull",
+  "options": [
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/wilcox/pwilcox": {
+  "name": "pwilcox",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "htest/pwr/pwr2p2nTest": {
+  "name": "pwr2p2nTest",
+  "options": [
+   "h",
+   "n1",
+   "n2",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "h",
+   "n1",
+   "n2",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwr2pTest": {
+  "name": "pwr2pTest",
+  "options": [
+   "h",
+   "n",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "h",
+   "n",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrAnovaTest": {
+  "name": "pwrAnovaTest",
+  "options": [
+   "k",
+   "n",
+   "f",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "k",
+   "n",
+   "f",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrChisqTest": {
+  "name": "pwrChisqTest",
+  "options": [
+   "w",
+   "N",
+   "df",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "w",
+   "N",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrF2Test": {
+  "name": "pwrF2Test",
+  "options": [
+   "u",
+   "v",
+   "f2",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "u",
+   "v",
+   "f2",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrNormTest": {
+  "name": "pwrNormTest",
+  "options": [
+   "d",
+   "n",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "d",
+   "n",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrPTest": {
+  "name": "pwrPTest",
+  "options": [
+   "h",
+   "n",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "h",
+   "n",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrRTest": {
+  "name": "pwrRTest",
+  "options": [
+   "n",
+   "r",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "n",
+   "r",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrT2nTest": {
+  "name": "pwrT2nTest",
+  "options": [
+   "n1",
+   "n2",
+   "d",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "n1",
+   "n2",
+   "d",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "htest/pwr/pwrTTest": {
+  "name": "pwrTTest",
+  "options": [
+   "n",
+   "d",
+   "type",
+   "alternative",
+   "sigLevel",
+   "power"
+  ],
+  "nullable": [
+   "n",
+   "d",
+   "sigLevel",
+   "power"
+  ]
+ },
+ "distributions/arcsine/qarcsine": {
+  "name": "qarcsine",
+  "options": [
+   "a",
+   "b",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/beta/qbeta": {
+  "name": "qbeta",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/binomial/qbinom": {
+  "name": "qbinom",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/birthday/qbirthday": {
+  "name": "qbirthday",
+  "options": [
+   "classes",
+   "coincident",
+   "exact"
+  ],
+  "nullable": []
+ },
+ "distributions/cauchy/qcauchy": {
+  "name": "qcauchy",
+  "options": [
+   "location",
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "descriptive/qcc/qcc": {
+  "name": "qcc",
+  "options": [
+   "type",
+   "sizes",
+   "center",
+   "stdDev",
+   "limits",
+   "newdata",
+   "newsizes",
+   "labels",
+   "newlabels",
+   "nsigmas",
+   "confidenceLevel",
+   "runLength",
+   "k"
+  ],
+  "nullable": []
+ },
+ "descriptive/qccTools/qccGroups": {
+  "name": "qccGroups",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/qccTools/qccOverdispersionTest": {
+  "name": "qccOverdispersionTest",
+  "options": [
+   "size",
+   "type"
+  ],
+  "nullable": []
+ },
+ "plot/quality/qccPlotData": {
+  "name": "qccPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/chisq/qchisq": {
+  "name": "qchisq",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/exponential/qexp": {
+  "name": "qexp",
+  "options": [
+   "rate",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/f/qf": {
+  "name": "qf",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/gamma/qgamma": {
+  "name": "qgamma",
+  "options": [
+   "rate",
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/geometric/qgeom": {
+  "name": "qgeom",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "htest/grubbs/qgrubbs": {
+  "name": "qgrubbs",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/hypergeometric/qhyper": {
+  "name": "qhyper",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/invgamma/qinvgamma": {
+  "name": "qinvgamma",
+  "options": [
+   "beta",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/kumaraswamy/qkumar": {
+  "name": "qkumar",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/laplace/qlaplace": {
+  "name": "qlaplace",
+  "options": [
+   "mu",
+   "sigma",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/lognormal/qlnorm": {
+  "name": "qlnorm",
+  "options": [
+   "meanlog",
+   "sdlog",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/logistic/qlogis": {
+  "name": "qlogis",
+  "options": [
+   "location",
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/mvt/qmvnorm": {
+  "name": "qmvnorm",
+  "options": [
+   "tail",
+   "corr",
+   "sigma",
+   "abseps",
+   "maxpts"
+  ],
+  "nullable": []
+ },
+ "distributions/mvt/qmvt": {
+  "name": "qmvt",
+  "options": [
+   "tail",
+   "corr",
+   "sigma",
+   "abseps",
+   "maxpts"
+  ],
+  "nullable": []
+ },
+ "distributions/negbinomial/qnbinom": {
+  "name": "qnbinom",
+  "options": [
+   "prob",
+   "mu",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/normal/qnorm": {
+  "name": "qnorm",
+  "options": [
+   "mean",
+   "sd",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/pareto/qpareto": {
+  "name": "qpareto",
+  "options": [
+   "a",
+   "b",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/poisson/qpois": {
+  "name": "qpois",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "plot/distribution/qqPlotData": {
+  "name": "qqPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/qq/qqline": {
+  "name": "qqline",
+  "options": [
+   "probs",
+   "qtype",
+   "distribution",
+   "datax"
+  ],
+  "nullable": []
+ },
+ "descriptive/qq/qqnorm": {
+  "name": "qqnorm",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/qr/qr": {
+  "name": "qr",
+  "options": [
+   "tol",
+   "lapack"
+  ],
+  "nullable": []
+ },
+ "linalg/qr/qrCoef": {
+  "name": "qrCoef",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/qr/qrFitted": {
+  "name": "qrFitted",
+  "options": [
+   "k"
+  ],
+  "nullable": []
+ },
+ "linalg/qr/qrQ": {
+  "name": "qrQ",
+  "options": [
+   "complete",
+   "dvec"
+  ],
+  "nullable": []
+ },
+ "linalg/qr/qrQty": {
+  "name": "qrQty",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/qr/qrQy": {
+  "name": "qrQy",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/qr/qrR": {
+  "name": "qrR",
+  "options": [
+   "complete"
+  ],
+  "nullable": []
+ },
+ "linalg/qr/qrResid": {
+  "name": "qrResid",
+  "options": [],
+  "nullable": []
+ },
+ "linalg/qr/qrSolve": {
+  "name": "qrSolve",
+  "options": [
+   "tol"
+  ],
+  "nullable": []
+ },
+ "linalg/qr/qrX": {
+  "name": "qrX",
+  "options": [
+   "complete",
+   "ncol"
+  ],
+  "nullable": []
+ },
+ "distributions/signrank/qsignrank": {
+  "name": "qsignrank",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/smirnov/qsmirnov": {
+  "name": "qsmirnov",
+  "options": [
+   "z",
+   "alternative",
+   "exact",
+   "simulate",
+   "B"
+  ],
+  "nullable": []
+ },
+ "distributions/t/qt": {
+  "name": "qt",
+  "options": [
+   "lowerTail",
+   "logP",
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "distributions/triangular/qtriang": {
+  "name": "qtriang",
+  "options": [
+   "a",
+   "b",
+   "c",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/tukey/qtukey": {
+  "name": "qtukey",
+  "options": [
+   "nranges",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "htest/rankTests/quadeTest": {
+  "name": "quadeTest",
+  "options": [
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "descriptive/quantile/quantile": {
+  "name": "quantile",
+  "options": [
+   "type",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "distributions/uniform/qunif": {
+  "name": "qunif",
+  "options": [
+   "min",
+   "max",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "models/bradleyterry/qvcalc": {
+  "name": "qvcalc",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/weibull/qweibull": {
+  "name": "qweibull",
+  "options": [
+   "scale",
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "distributions/wilcox/qwilcox": {
+  "name": "qwilcox",
+  "options": [
+   "lowerTail",
+   "logP"
+  ],
+  "nullable": []
+ },
+ "random/r2dtable/r2dtable": {
+  "name": "r2dtable",
+  "options": [],
+  "nullable": []
+ },
+ "random/wishart/rWishart": {
+  "name": "rWishart",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/range": {
+  "name": "range",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "descriptive/rank/rank": {
+  "name": "rank",
+  "options": [
+   "tiesMethod",
+   "naLast"
+  ],
+  "nullable": []
+ },
+ "meta/ranktest/ranktest": {
+  "name": "ranktest",
+  "options": [
+   "vi",
+   "sei"
+  ],
+  "nullable": []
+ },
+ "models/lmerStep/ranova": {
+  "name": "ranova",
+  "options": [
+   "reduceTerms"
+  ],
+  "nullable": []
+ },
+ "random/extra/rarcsine": {
+  "name": "rarcsine",
+  "options": [
+   "a",
+   "b"
+  ],
+  "nullable": []
+ },
+ "random/beta/rbeta": {
+  "name": "rbeta",
+  "options": [
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/rbind": {
+  "name": "rbind",
+  "options": [],
+  "nullable": []
+ },
+ "random/binomial/rbinom": {
+  "name": "rbinom",
+  "options": [],
+  "nullable": []
+ },
+ "random/continuous/rcauchy": {
+  "name": "rcauchy",
+  "options": [
+   "location",
+   "scale"
+  ],
+  "nullable": []
+ },
+ "random/gamma/rchisq": {
+  "name": "rchisq",
+  "options": [
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "linalg/solve/rcond": {
+  "name": "rcond",
+  "options": [
+   "norm",
+   "triangular",
+   "uplo"
+  ],
+  "nullable": []
+ },
+ "io/delim/readCsv": {
+  "name": "readCsv",
+  "options": [
+   "header",
+   "sep",
+   "quote",
+   "dec",
+   "numerals",
+   "rowNames",
+   "colNames",
+   "naStrings",
+   "colClasses",
+   "nrows",
+   "skip",
+   "checkNames",
+   "fill",
+   "stripWhite",
+   "blankLinesSkip",
+   "commentChar",
+   "allowEscapes",
+   "flush",
+   "stringsAsFactors",
+   "tryLogical",
+   "encoding",
+   "strict"
+  ],
+  "nullable": [
+   "rowNames",
+   "colClasses"
+  ]
+ },
+ "io/delim/readCsv2": {
+  "name": "readCsv2",
+  "options": [
+   "header",
+   "sep",
+   "quote",
+   "dec",
+   "numerals",
+   "rowNames",
+   "colNames",
+   "naStrings",
+   "colClasses",
+   "nrows",
+   "skip",
+   "checkNames",
+   "fill",
+   "stripWhite",
+   "blankLinesSkip",
+   "commentChar",
+   "allowEscapes",
+   "flush",
+   "stringsAsFactors",
+   "tryLogical",
+   "encoding",
+   "strict"
+  ],
+  "nullable": [
+   "rowNames",
+   "colClasses"
+  ]
+ },
+ "io/delim/readDelim": {
+  "name": "readDelim",
+  "options": [
+   "header",
+   "sep",
+   "quote",
+   "dec",
+   "numerals",
+   "rowNames",
+   "colNames",
+   "naStrings",
+   "colClasses",
+   "nrows",
+   "skip",
+   "checkNames",
+   "fill",
+   "stripWhite",
+   "blankLinesSkip",
+   "commentChar",
+   "allowEscapes",
+   "flush",
+   "stringsAsFactors",
+   "tryLogical",
+   "encoding",
+   "strict"
+  ],
+  "nullable": [
+   "rowNames",
+   "colClasses"
+  ]
+ },
+ "io/delim/readDelim2": {
+  "name": "readDelim2",
+  "options": [
+   "header",
+   "sep",
+   "quote",
+   "dec",
+   "numerals",
+   "rowNames",
+   "colNames",
+   "naStrings",
+   "colClasses",
+   "nrows",
+   "skip",
+   "checkNames",
+   "fill",
+   "stripWhite",
+   "blankLinesSkip",
+   "commentChar",
+   "allowEscapes",
+   "flush",
+   "stringsAsFactors",
+   "tryLogical",
+   "encoding",
+   "strict"
+  ],
+  "nullable": [
+   "rowNames",
+   "colClasses"
+  ]
+ },
+ "io/haven/readDta": {
+  "name": "readDta",
+  "options": [
+   "encoding",
+   "colSelect",
+   "skip",
+   "nMax",
+   "dates"
+  ],
+  "nullable": []
+ },
+ "io/haven/readPor": {
+  "name": "readPor",
+  "options": [
+   "userNa",
+   "colSelect",
+   "skip",
+   "nMax",
+   "dates"
+  ],
+  "nullable": []
+ },
+ "io/haven/readSas": {
+  "name": "readSas",
+  "options": [
+   "encoding",
+   "colSelect",
+   "skip",
+   "nMax",
+   "dates"
+  ],
+  "nullable": []
+ },
+ "io/haven/readSav": {
+  "name": "readSav",
+  "options": [
+   "encoding",
+   "userNa",
+   "colSelect",
+   "skip",
+   "nMax",
+   "dates"
+  ],
+  "nullable": []
+ },
+ "io/delim/readTable": {
+  "name": "readTable",
+  "options": [
+   "header",
+   "sep",
+   "quote",
+   "dec",
+   "numerals",
+   "rowNames",
+   "colNames",
+   "naStrings",
+   "colClasses",
+   "nrows",
+   "skip",
+   "checkNames",
+   "fill",
+   "stripWhite",
+   "blankLinesSkip",
+   "commentChar",
+   "allowEscapes",
+   "flush",
+   "stringsAsFactors",
+   "tryLogical",
+   "encoding",
+   "strict"
+  ],
+  "nullable": [
+   "rowNames",
+   "colClasses"
+  ]
+ },
+ "io/readxl/readXlsx": {
+  "name": "readXlsx",
+  "options": [
+   "sheet",
+   "range",
+   "colNames",
+   "colTypes",
+   "na",
+   "trimWs",
+   "skip",
+   "nMax",
+   "guessMax",
+   "dates"
+  ],
+  "nullable": []
+ },
+ "io/haven/readXpt": {
+  "name": "readXpt",
+  "options": [
+   "encoding",
+   "colSelect",
+   "skip",
+   "nMax",
+   "dates"
+  ],
+  "nullable": []
+ },
+ "models/emmGrid/refGrid": {
+  "name": "refGrid",
+  "options": [
+   "at",
+   "covReduce",
+   "covKeep",
+   "nuisance",
+   "wtNuis",
+   "offset",
+   "lmerDf",
+   "df",
+   "type",
+   "regrid",
+   "multName",
+   "mode",
+   "rescale",
+   "nesting",
+   "sigma",
+   "biasAdjust",
+   "multLevs",
+   "counterfactuals"
+  ],
+  "nullable": [
+   "nesting"
+  ]
+ },
+ "models/emmeans/regrid": {
+  "name": "regrid",
+  "options": [
+   "transform",
+   "biasAdjust",
+   "sigma"
+  ],
+  "nullable": []
+ },
+ "models/metaAnalysis/regtest": {
+  "name": "regtest",
+  "options": [
+   "model",
+   "predictor",
+   "ni",
+   "retFit",
+   "level"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/remainder": {
+  "name": "remainder",
+  "options": [],
+  "nullable": []
+ },
+ "models/aovTables/replications": {
+  "name": "replications",
+  "options": [],
+  "nullable": []
+ },
+ "format/report/report": {
+  "name": "report",
+  "options": [
+   "style",
+   "locale",
+   "as",
+   "digits",
+   "pDigits",
+   "pooled",
+   "effectSize",
+   "exponentiate"
+  ],
+  "nullable": []
+ },
+ "format/index/resolveText": {
+  "name": "resolveText",
+  "options": [],
+  "nullable": []
+ },
+ "random/continuous/rexp": {
+  "name": "rexp",
+  "options": [
+   "rate"
+  ],
+  "nullable": []
+ },
+ "random/gamma/rf": {
+  "name": "rf",
+  "options": [
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "htest/free1way/rfree1way": {
+  "name": "rfree1way",
+  "options": [
+   "prob",
+   "allocRatio",
+   "blocks",
+   "strataRatio",
+   "delta",
+   "link"
+  ],
+  "nullable": []
+ },
+ "random/gamma/rgamma": {
+  "name": "rgamma",
+  "options": [
+   "rate",
+   "scale"
+  ],
+  "nullable": []
+ },
+ "random/poisson/rgeom": {
+  "name": "rgeom",
+  "options": [],
+  "nullable": []
+ },
+ "random/hyper/rhyper": {
+  "name": "rhyper",
+  "options": [],
+  "nullable": []
+ },
+ "random/extra/rinvgamma": {
+  "name": "rinvgamma",
+  "options": [
+   "beta"
+  ],
+  "nullable": []
+ },
+ "random/extra/rkumar": {
+  "name": "rkumar",
+  "options": [],
+  "nullable": []
+ },
+ "random/extra/rlaplace": {
+  "name": "rlaplace",
+  "options": [
+   "mu",
+   "sigma"
+  ],
+  "nullable": []
+ },
+ "models/rlm/rlm": {
+  "name": "rlm",
+  "options": [
+   "method",
+   "psi",
+   "scaleEst",
+   "init",
+   "weights",
+   "wtMethod",
+   "k",
+   "a",
+   "b",
+   "c",
+   "k2",
+   "maxit",
+   "acc",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/rlm/rlmSummary": {
+  "name": "rlmSummary",
+  "options": [],
+  "nullable": []
+ },
+ "models/rlm/rlmVcov": {
+  "name": "rlmVcov",
+  "options": [],
+  "nullable": []
+ },
+ "random/continuous/rlnorm": {
+  "name": "rlnorm",
+  "options": [
+   "meanlog",
+   "sdlog"
+  ],
+  "nullable": []
+ },
+ "random/continuous/rlogis": {
+  "name": "rlogis",
+  "options": [
+   "location",
+   "scale"
+  ],
+  "nullable": []
+ },
+ "models/metaAnalysis/rma": {
+  "name": "rma",
+  "options": [
+   "method",
+   "mods",
+   "data",
+   "intercept",
+   "test",
+   "level",
+   "control",
+   "weights"
+  ],
+  "nullable": []
+ },
+ "meta/rmaGlmm/rmaGlmm": {
+  "name": "rmaGlmm",
+  "options": [
+   "measure",
+   "ai",
+   "bi",
+   "ci",
+   "di",
+   "n1i",
+   "n2i",
+   "x1i",
+   "t1i",
+   "x2i",
+   "t2i",
+   "xi",
+   "mi",
+   "ni",
+   "ti",
+   "mods",
+   "data",
+   "intercept",
+   "model",
+   "method",
+   "coding",
+   "cor",
+   "test",
+   "level",
+   "btt",
+   "nAGQ",
+   "add",
+   "to",
+   "drop00"
+  ],
+  "nullable": []
+ },
+ "meta/rmaMh/rmaMh": {
+  "name": "rmaMh",
+  "options": [
+   "measure",
+   "x1i",
+   "t1i",
+   "x2i",
+   "t2i",
+   "correct",
+   "ai",
+   "bi",
+   "ci",
+   "di",
+   "n1i",
+   "n2i",
+   "add",
+   "to",
+   "drop00",
+   "level",
+   "slab"
+  ],
+  "nullable": []
+ },
+ "meta/rmaMv/rmaMv": {
+  "name": "rmaMv",
+  "options": [
+   "mods",
+   "data",
+   "intercept",
+   "random",
+   "struct",
+   "dist",
+   "cvvc",
+   "R",
+   "Rscale",
+   "sparse",
+   "method",
+   "test",
+   "dfs",
+   "level",
+   "btt",
+   "sigma2",
+   "tau2",
+   "rho",
+   "gamma2",
+   "phi",
+   "slab",
+   "control"
+  ],
+  "nullable": []
+ },
+ "meta/rmaMh/rmaPeto": {
+  "name": "rmaPeto",
+  "options": [
+   "ai",
+   "bi",
+   "ci",
+   "di",
+   "n1i",
+   "n2i",
+   "add",
+   "to",
+   "drop00",
+   "level",
+   "slab"
+  ],
+  "nullable": []
+ },
+ "models/rmst2/rmst2": {
+  "name": "rmst2",
+  "options": [
+   "tau",
+   "covariates",
+   "covariateNames",
+   "confLevel",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "random/binomial/rmultinom": {
+  "name": "rmultinom",
+  "options": [],
+  "nullable": []
+ },
+ "random/poisson/rnbinom": {
+  "name": "rnbinom",
+  "options": [
+   "prob",
+   "mu"
+  ],
+  "nullable": []
+ },
+ "random/negbin/rnegbin": {
+  "name": "rnegbin",
+  "options": [],
+  "nullable": []
+ },
+ "random/rng/RNGkind": {
+  "name": "RNGkind",
+  "options": [
+   "kind",
+   "normalKind",
+   "sampleKind"
+  ],
+  "nullable": []
+ },
+ "random/continuous/rnorm": {
+  "name": "rnorm",
+  "options": [
+   "mean",
+   "sd"
+  ],
+  "nullable": []
+ },
+ "meta/rmaRobust/robustRma": {
+  "name": "robustRma",
+  "options": [
+   "adjust",
+   "clubSandwich"
+  ],
+  "nullable": []
+ },
+ "htest/roc/roc": {
+  "name": "roc",
+  "options": [
+   "levels",
+   "direction",
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "plot/survival/rocPlotData": {
+  "name": "rocPlotData",
+  "options": [],
+  "nullable": []
+ },
+ "htest/rocTest/rocTest": {
+  "name": "rocTest",
+  "options": [
+   "method",
+   "specificity",
+   "sensitivity",
+   "partialAuc",
+   "focus",
+   "correct",
+   "alternative",
+   "paired",
+   "confLevel",
+   "bootN",
+   "bootStratified",
+   "levels",
+   "direction"
+  ],
+  "nullable": []
+ },
+ "random/extra/rpareto": {
+  "name": "rpareto",
+  "options": [
+   "a",
+   "b"
+  ],
+  "nullable": []
+ },
+ "random/poisson/rpois": {
+  "name": "rpois",
+  "options": [],
+  "nullable": []
+ },
+ "models/rq/rq": {
+  "name": "rq",
+  "options": [
+   "tau",
+   "method",
+   "weights",
+   "contrasts",
+   "levels",
+   "maxit",
+   "eps",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/rq/rqAnova": {
+  "name": "rqAnova",
+  "options": [],
+  "nullable": []
+ },
+ "models/rq/rqPredict": {
+  "name": "rqPredict",
+  "options": [],
+  "nullable": []
+ },
+ "models/rq/rqPredictInterval": {
+  "name": "rqPredictInterval",
+  "options": [
+   "interval",
+   "type",
+   "level"
+  ],
+  "nullable": []
+ },
+ "models/rq/rqSummary": {
+  "name": "rqSummary",
+  "options": [
+   "se",
+   "R",
+   "bsmethod",
+   "covariance",
+   "level",
+   "iid"
+  ],
+  "nullable": []
+ },
+ "random/rank/rsignrank": {
+  "name": "rsignrank",
+  "options": [],
+  "nullable": []
+ },
+ "distributions/smirnov/rsmirnov": {
+  "name": "rsmirnov",
+  "options": [
+   "z",
+   "alternative"
+  ],
+  "nullable": []
+ },
+ "random/gamma/rt": {
+  "name": "rt",
+  "options": [
+   "ncp"
+  ],
+  "nullable": []
+ },
+ "random/extra/rtriang": {
+  "name": "rtriang",
+  "options": [
+   "a",
+   "b",
+   "c"
+  ],
+  "nullable": []
+ },
+ "random/continuous/runif": {
+  "name": "runif",
+  "options": [
+   "min",
+   "max"
+  ],
+  "nullable": []
+ },
+ "smoothing/runmed/runmed": {
+  "name": "runmed",
+  "options": [
+   "endrule",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "timeseries/tseries/runsTest": {
+  "name": "runsTest",
+  "options": [
+   "alternative"
+  ],
+  "nullable": []
+ },
+ "random/continuous/rweibull": {
+  "name": "rweibull",
+  "options": [
+   "scale"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/rwf": {
+  "name": "rwf",
+  "options": [
+   "h",
+   "drift",
+   "level",
+   "lag"
+  ],
+  "nullable": []
+ },
+ "random/rank/rwilcox": {
+  "name": "rwilcox",
+  "options": [],
+  "nullable": []
+ },
+ "multivariate/sammon/sammon": {
+  "name": "sammon",
+  "options": [
+   "k",
+   "y",
+   "niter",
+   "magic",
+   "tol"
+  ],
+  "nullable": []
+ },
+ "random/sample/sample": {
+  "name": "sample",
+  "options": [
+   "size",
+   "replace",
+   "prob"
+  ],
+  "nullable": []
+ },
+ "random/sample/sampleInt": {
+  "name": "sampleInt",
+  "options": [
+   "size",
+   "replace",
+   "prob"
+  ],
+  "nullable": []
+ },
+ "descriptive/moments/scale": {
+  "name": "scale",
+  "options": [
+   "center",
+   "scale"
+  ],
+  "nullable": []
+ },
+ "htest/scheffe/scheffePostHoc": {
+  "name": "scheffePostHoc",
+  "options": [
+   "contrasts",
+   "confLevel"
+  ],
+  "nullable": [
+   "confLevel"
+  ]
+ },
+ "htest/scheffe/scheffeTest": {
+  "name": "scheffeTest",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "linalg/schur/schur": {
+  "name": "schur",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/sd": {
+  "name": "sd",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "models/aovTables/seContrast": {
+  "name": "seContrast",
+  "options": [
+   "coef"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/seSpPPVNPV": {
+  "name": "seSpPPVNPV",
+  "options": [
+   "iid",
+   "cause",
+   "weighting",
+   "times",
+   "otherMarkers"
+  ],
+  "nullable": []
+ },
+ "timeseries/stl/seasadj": {
+  "name": "seasadj",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/seasonalComponent": {
+  "name": "seasonalComponent",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/seasonaldummy": {
+  "name": "seasonaldummy",
+  "options": [
+   "frequency",
+   "n",
+   "start",
+   "h"
+  ],
+  "nullable": []
+ },
+ "htest/selectionDesign/selectionDesign": {
+  "name": "selectionDesign",
+  "options": [
+   "p",
+   "D",
+   "k",
+   "n",
+   "probability",
+   "nMax"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/seq": {
+  "name": "seq",
+  "options": [
+   "by",
+   "lengthOut"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/ses": {
+  "name": "ses",
+  "options": [
+   "h",
+   "level",
+   "initial",
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "random/rng/setRandomSeed": {
+  "name": "setRandomSeed",
+  "options": [],
+  "nullable": []
+ },
+ "random/rng/setSeed": {
+  "name": "setSeed",
+  "options": [],
+  "nullable": []
+ },
+ "htest/normalityTests/sfTest": {
+  "name": "sfTest",
+  "options": [],
+  "nullable": []
+ },
+ "htest/onewayTest/shapiroTest": {
+  "name": "shapiroTest",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/qcc/shewhartRules": {
+  "name": "shewhartRules",
+  "options": [
+   "runLength"
+  ],
+  "nullable": []
+ },
+ "htest/williams/shirleyWilliamsTest": {
+  "name": "shirleyWilliamsTest",
+  "options": [
+   "alternative",
+   "method",
+   "nperm",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "multivariate/silhouette/silhouette": {
+  "name": "silhouette",
+  "options": [],
+  "nullable": []
+ },
+ "causal/moderation/simSlopes": {
+  "name": "simSlopes",
+  "options": [
+   "pred",
+   "modx",
+   "modxValues",
+   "johnsonNeyman",
+   "jnAlpha",
+   "ciWidth",
+   "robust"
+  ],
+  "nullable": []
+ },
+ "models/simulateFit/simulateGlm": {
+  "name": "simulateGlm",
+  "options": [
+   "nsim",
+   "seed"
+  ],
+  "nullable": [
+   "seed"
+  ]
+ },
+ "models/mixedSimulate/simulateGlmer": {
+  "name": "simulateGlmer",
+  "options": [
+   "nsim",
+   "seed",
+   "useU",
+   "reForm",
+   "newdata",
+   "newparams",
+   "allowNewLevels"
+  ],
+  "nullable": [
+   "seed",
+   "reForm"
+  ]
+ },
+ "models/simulateFit/simulateLm": {
+  "name": "simulateLm",
+  "options": [
+   "nsim",
+   "seed"
+  ],
+  "nullable": [
+   "seed"
+  ]
+ },
+ "models/mixedSimulate/simulateLmer": {
+  "name": "simulateLmer",
+  "options": [
+   "nsim",
+   "seed",
+   "useU",
+   "reForm",
+   "newdata",
+   "newparams",
+   "allowNewLevels"
+  ],
+  "nullable": [
+   "seed",
+   "reForm"
+  ]
+ },
+ "descriptive/moments/skewness": {
+  "name": "skewness",
+  "options": [
+   "type"
+  ],
+  "nullable": []
+ },
+ "smoothing/runmed/smoothEnds": {
+  "name": "smoothEnds",
+  "options": [],
+  "nullable": []
+ },
+ "htest/smoothRoc/smoothRoc": {
+  "name": "smoothRoc",
+  "options": [
+   "method",
+   "n",
+   "bw",
+   "adjust",
+   "kernel",
+   "density",
+   "densityControls",
+   "densityCases"
+  ],
+  "nullable": []
+ },
+ "smoothing/smoothSpline/smoothSpline": {
+  "name": "smoothSpline",
+  "options": [
+   "w",
+   "df",
+   "spar",
+   "lambda",
+   "cv",
+   "allKnots",
+   "nknots",
+   "dfOffset",
+   "penalty",
+   "controlSpar",
+   "tol"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/snaive": {
+  "name": "snaive",
+  "options": [
+   "frequency",
+   "h",
+   "level"
+  ],
+  "nullable": []
+ },
+ "causal/mediationProcedures/sobelTest": {
+  "name": "sobelTest",
+  "options": [
+   "treat",
+   "mediator"
+  ],
+  "nullable": []
+ },
+ "linalg/solve/solve": {
+  "name": "solve",
+  "options": [
+   "tol"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/specAr": {
+  "name": "specAr",
+  "options": [
+   "nFreq",
+   "order",
+   "method",
+   "frequency"
+  ],
+  "nullable": []
+ },
+ "timeseries/spectrum/specPgram": {
+  "name": "specPgram",
+  "options": [
+   "spans",
+   "kernel",
+   "taper",
+   "pad",
+   "fast",
+   "demean",
+   "detrend",
+   "frequency",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "timeseries/spectrum/specTaper": {
+  "name": "specTaper",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/spectrum/spectrum": {
+  "name": "spectrum",
+  "options": [
+   "method",
+   "nFreq",
+   "order",
+   "arMethod",
+   "spans",
+   "kernel",
+   "taper",
+   "pad",
+   "fast",
+   "demean",
+   "detrend",
+   "frequency",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "numerics/interp/spline": {
+  "name": "spline",
+  "options": [
+   "n",
+   "method",
+   "xmin",
+   "xmax",
+   "xout",
+   "ties"
+  ],
+  "nullable": []
+ },
+ "models/splines/splineDesign": {
+  "name": "splineDesign",
+  "options": [
+   "ord",
+   "derivs",
+   "outerOk"
+  ],
+  "nullable": []
+ },
+ "models/splines/splineKnots": {
+  "name": "splineKnots",
+  "options": [],
+  "nullable": []
+ },
+ "models/splines/splineOrder": {
+  "name": "splineOrder",
+  "options": [],
+  "nullable": []
+ },
+ "numerics/interp/splinefun": {
+  "name": "splinefun",
+  "options": [
+   "method",
+   "ties"
+  ],
+  "nullable": []
+ },
+ "numerics/interp/splinefunH": {
+  "name": "splinefunH",
+  "options": [],
+  "nullable": []
+ },
+ "data/grouping/split": {
+  "name": "split",
+  "options": [
+   "drop",
+   "levels",
+   "sep"
+  ],
+  "nullable": []
+ },
+ "models/selfStart/SSasymp": {
+  "name": "SSasymp",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSasympOff": {
+  "name": "SSasympOff",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSasympOrig": {
+  "name": "SSasympOrig",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSbiexp": {
+  "name": "SSbiexp",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSfol": {
+  "name": "SSfol",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSfpl": {
+  "name": "SSfpl",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSgompertz": {
+  "name": "SSgompertz",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSlogis": {
+  "name": "SSlogis",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSmicmen": {
+  "name": "SSmicmen",
+  "options": [],
+  "nullable": []
+ },
+ "models/selfStart/SSweibull": {
+  "name": "SSweibull",
+  "options": [],
+  "nullable": []
+ },
+ "htest/sampleSize/ssizeCT": {
+  "name": "ssizeCT",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSize/ssizeEpi": {
+  "name": "ssizeEpi",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSizeExtra/ssizeEpiInt": {
+  "name": "ssizeEpiInt",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSizeExtra/ssizePaired2x2": {
+  "name": "ssizePaired2x2",
+  "options": [
+   "nmax",
+   "sigLevel",
+   "alternative",
+   "strict",
+   "nullOddsRatio",
+   "errbound",
+   "tsmethod"
+  ],
+  "nullable": []
+ },
+ "htest/sampleSizeExtra/ssizeStratify": {
+  "name": "ssizeStratify",
+  "options": [
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "models/step/step": {
+  "name": "step",
+  "options": [
+   "scope",
+   "direction",
+   "k",
+   "scale",
+   "steps"
+  ],
+  "nullable": []
+ },
+ "models/step/stepAIC": {
+  "name": "stepAIC",
+  "options": [
+   "scope",
+   "direction",
+   "k",
+   "scale",
+   "steps"
+  ],
+  "nullable": []
+ },
+ "timeseries/stl/stl": {
+  "name": "stl",
+  "options": [
+   "frequency",
+   "sWindow",
+   "sDegree",
+   "tWindow",
+   "tDegree",
+   "lWindow",
+   "lDegree",
+   "sJump",
+   "tJump",
+   "lJump",
+   "robust",
+   "inner",
+   "outer"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/stlf": {
+  "name": "stlf",
+  "options": [
+   "frequency",
+   "h",
+   "level"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastDispatch/stlm": {
+  "name": "stlm",
+  "options": [
+   "frequency",
+   "method",
+   "etsModel",
+   "sWindow",
+   "robust",
+   "lambda",
+   "biasadj"
+  ],
+  "nullable": []
+ },
+ "timeseries/structTS/structTS": {
+  "name": "structTS",
+  "options": [
+   "type",
+   "frequency",
+   "init",
+   "fixed",
+   "optimControl"
+  ],
+  "nullable": []
+ },
+ "htest/tableTests/stuartMaxwellTest": {
+  "name": "stuartMaxwellTest",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/dataFrames/subset": {
+  "name": "subset",
+  "options": [
+   "select"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/subtract": {
+  "name": "subtract",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/sum": {
+  "name": "sum",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "timeseries/stl/supsmu": {
+  "name": "supsmu",
+  "options": [
+   "span",
+   "bass",
+   "wt",
+   "periodic"
+  ],
+  "nullable": []
+ },
+ "plot/survival/survPlotData": {
+  "name": "survPlotData",
+  "options": [
+   "fun",
+   "riskTimes"
+  ],
+  "nullable": []
+ },
+ "models/survSplit/survSplit": {
+  "name": "survSplit",
+  "options": [
+   "cut",
+   "start",
+   "end",
+   "event",
+   "episode",
+   "id",
+   "zero",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "plot/survival/survTableData": {
+  "name": "survTableData",
+  "options": [
+   "times"
+  ],
+  "nullable": []
+ },
+ "models/survival/survdiff": {
+  "name": "survdiff",
+  "options": [
+   "rho",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/survival/survfit": {
+  "name": "survfit",
+  "options": [
+   "group",
+   "levels",
+   "start",
+   "id",
+   "weights",
+   "ctype",
+   "stype",
+   "robust",
+   "cluster",
+   "rmean",
+   "confType",
+   "confInt",
+   "scale",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/survfitCoxph/survfitCoxph": {
+  "name": "survfitCoxph",
+  "options": [
+   "newdata",
+   "confType",
+   "confInt",
+   "times",
+   "scale",
+   "start",
+   "confLevel",
+   "levels",
+   "weights",
+   "strata",
+   "robust",
+   "control",
+   "nocenter",
+   "ties",
+   "init"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/survivalROC": {
+  "name": "survivalROC",
+  "options": [
+   "predictTime",
+   "levels",
+   "cutValues",
+   "method",
+   "span",
+   "lambda",
+   "window"
+  ],
+  "nullable": []
+ },
+ "models/survreg/survreg": {
+  "name": "survreg",
+  "options": [
+   "type",
+   "levels",
+   "time2",
+   "dist",
+   "weights",
+   "offset",
+   "strata",
+   "scale",
+   "init",
+   "df",
+   "parms",
+   "control",
+   "robust",
+   "cluster",
+   "intercept",
+   "confLevel"
+  ],
+  "nullable": []
+ },
+ "models/survreg/survregPredict": {
+  "name": "survregPredict",
+  "options": [
+   "type",
+   "p",
+   "newX",
+   "newStrata",
+   "newOffset",
+   "seFit",
+   "newdata"
+  ],
+  "nullable": []
+ },
+ "models/survreg/survregResiduals": {
+  "name": "survregResiduals",
+  "options": [
+   "type",
+   "weighted"
+  ],
+  "nullable": []
+ },
+ "linalg/svd/svd": {
+  "name": "svd",
+  "options": [
+   "nu",
+   "nv"
+  ],
+  "nullable": []
+ },
+ "models/svyglm/svyglm": {
+  "name": "svyglm",
+  "options": [
+   "weights",
+   "family",
+   "levels",
+   "link",
+   "epsilon",
+   "maxit"
+  ],
+  "nullable": []
+ },
+ "linalg/ops/t": {
+  "name": "t",
+  "options": [],
+  "nullable": []
+ },
+ "htest/tTest/tTest": {
+  "name": "tTest",
+  "options": [
+   "alternative",
+   "mu",
+   "paired",
+   "varEqual",
+   "confLevel",
+   "naAction",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/tTOST/tTOST": {
+  "name": "tTOST",
+  "options": [
+   "eqb",
+   "lowEqbound",
+   "highEqbound",
+   "hypothesis",
+   "paired",
+   "varEqual",
+   "alpha",
+   "mu",
+   "eqboundType",
+   "biasCorrection",
+   "rmCorrection",
+   "glass",
+   "smdCi"
+  ],
+  "nullable": []
+ },
+ "descriptive/table/table": {
+  "name": "table",
+  "options": [
+   "useNA"
+  ],
+  "nullable": []
+ },
+ "causal/balance/tableOneSmd": {
+  "name": "tableOneSmd",
+  "options": [
+   "factor",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "descriptive/table/tabulate": {
+  "name": "tabulate",
+  "options": [],
+  "nullable": []
+ },
+ "htest/multipleComparisons/tamhaneT2Test": {
+  "name": "tamhaneT2Test",
+  "options": [
+   "welch",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "data/grouping/tapply": {
+  "name": "tapply",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "linalg/basic/tcrossprod": {
+  "name": "tcrossprod",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/tseries/terasvirtaTest": {
+  "name": "terasvirtaTest",
+  "options": [
+   "lag",
+   "type",
+   "scale"
+  ],
+  "nullable": []
+ },
+ "models/glmNb/thetaMd": {
+  "name": "thetaMd",
+  "options": [
+   "weights"
+  ],
+  "nullable": []
+ },
+ "models/glmNb/thetaMl": {
+  "name": "thetaMl",
+  "options": [
+   "weights"
+  ],
+  "nullable": []
+ },
+ "models/glmNb/thetaMm": {
+  "name": "thetaMm",
+  "options": [
+   "weights"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/thetaf": {
+  "name": "thetaf",
+  "options": [
+   "frequency",
+   "h",
+   "level"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/timeROC": {
+  "name": "timeROC",
+  "options": [
+   "times",
+   "cause",
+   "weighting",
+   "otherMarkers",
+   "iid",
+   "roc"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/timeROCAucCurve": {
+  "name": "timeROCAucCurve",
+  "options": [
+   "fp",
+   "level",
+   "nSim"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/timeROCAucDiff": {
+  "name": "timeROCAucDiff",
+  "options": [
+   "level",
+   "fp"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/timeROCCompare": {
+  "name": "timeROCCompare",
+  "options": [
+   "adjusted"
+  ],
+  "nullable": []
+ },
+ "htest/timeROC/timeROCConfint": {
+  "name": "timeROCConfint",
+  "options": [
+   "level",
+   "nSim"
+  ],
+  "nullable": []
+ },
+ "models/competingRisks/timepoints": {
+  "name": "timepoints",
+  "options": [],
+  "nullable": []
+ },
+ "models/survSplit/tmerge": {
+  "name": "tmerge",
+  "options": [
+   "id",
+   "ops",
+   "tstart",
+   "tstop",
+   "idname",
+   "tstartname",
+   "tstopname",
+   "delay",
+   "naRm",
+   "tdcstart"
+  ],
+  "nullable": []
+ },
+ "models/survSplit/tmergeCounts": {
+  "name": "tmergeCounts",
+  "options": [],
+  "nullable": []
+ },
+ "format/index/toBlocks": {
+  "name": "toBlocks",
+  "options": [
+   "locale",
+   "as",
+   "digits",
+   "full",
+   "explain",
+   "exponentiate",
+   "backtransf"
+  ],
+  "nullable": []
+ },
+ "descriptive/dataFrames/toRows": {
+  "name": "toRows",
+  "options": [],
+  "nullable": []
+ },
+ "models/tobit/tobit": {
+  "name": "tobit",
+  "options": [
+   "left",
+   "right",
+   "dist",
+   "df",
+   "parms",
+   "weights",
+   "contrasts",
+   "control",
+   "naAction"
+  ],
+  "nullable": []
+ },
+ "models/tobit/tobitSummary": {
+  "name": "tobitSummary",
+  "options": [],
+  "nullable": []
+ },
+ "htest/equivalence/tost": {
+  "name": "tost",
+  "options": [
+   "epsilon",
+   "paired",
+   "varEqual",
+   "confLevel",
+   "alpha"
+  ],
+  "nullable": []
+ },
+ "format/index/translateWarning": {
+  "name": "translateWarning",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/trendcycle": {
+  "name": "trendcycle",
+  "options": [],
+  "nullable": []
+ },
+ "special/psigamma/trigamma": {
+  "name": "trigamma",
+  "options": [
+   "rCompatible"
+  ],
+  "nullable": []
+ },
+ "causal/weightit/trimWeights": {
+  "name": "trimWeights",
+  "options": [
+   "at",
+   "lower",
+   "treat",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "meta/metaextra/trimfill": {
+  "name": "trimfill",
+  "options": [
+   "level",
+   "methodTau",
+   "methodRandomCi",
+   "methodTauCi",
+   "levelMa",
+   "levelPredict",
+   "levelHetstat",
+   "side",
+   "maxiter"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/tsCV": {
+  "name": "tsCV",
+  "options": [
+   "h"
+  ],
+  "nullable": []
+ },
+ "timeseries/statsTs/tsFilter": {
+  "name": "tsFilter",
+  "options": [
+   "method",
+   "sides",
+   "circular",
+   "init"
+  ],
+  "nullable": []
+ },
+ "timeseries/structTS/tsSmooth": {
+  "name": "tsSmooth",
+  "options": [],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/tsclean": {
+  "name": "tsclean",
+  "options": [
+   "frequency",
+   "replaceMissing",
+   "iterate"
+  ],
+  "nullable": []
+ },
+ "timeseries/structTS/tsdiag": {
+  "name": "tsdiag",
+  "options": [
+   "gofLag"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastSimple/tslm": {
+  "name": "tslm",
+  "options": [
+   "frequency",
+   "trend",
+   "season"
+  ],
+  "nullable": []
+ },
+ "timeseries/forecastUtils/tsoutliers": {
+  "name": "tsoutliers",
+  "options": [
+   "frequency",
+   "iterate"
+  ],
+  "nullable": []
+ },
+ "htest/tTOST/tsumTOST": {
+  "name": "tsumTOST",
+  "options": [
+   "eqb",
+   "lowEqbound",
+   "highEqbound",
+   "hypothesis",
+   "paired",
+   "varEqual",
+   "alpha",
+   "mu",
+   "eqboundType",
+   "biasCorrection",
+   "rmCorrection",
+   "glass",
+   "smdCi"
+  ],
+  "nullable": []
+ },
+ "htest/aov/TukeyHSD": {
+  "name": "TukeyHSD",
+  "options": [
+   "confLevel",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "smoothing/tukeySmooth/tukeySmooth": {
+  "name": "tukeySmooth",
+  "options": [
+   "kind",
+   "twiceit",
+   "endrule",
+   "doEnds"
+  ],
+  "nullable": []
+ },
+ "htest/multipleComparisons/tukeyTest": {
+  "name": "tukeyTest",
+  "options": [
+   "levels"
+  ],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleMeanEquality": {
+  "name": "twoSampleMeanEquality",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleMeanEquivalence": {
+  "name": "twoSampleMeanEquivalence",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleMeanNis": {
+  "name": "twoSampleMeanNis",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleProportionEquality": {
+  "name": "twoSampleProportionEquality",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleProportionEquivalence": {
+  "name": "twoSampleProportionEquivalence",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleProportionNis": {
+  "name": "twoSampleProportionNis",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleSurvivalEquality": {
+  "name": "twoSampleSurvivalEquality",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleSurvivalEquivalence": {
+  "name": "twoSampleSurvivalEquivalence",
+  "options": [],
+  "nullable": []
+ },
+ "htest/trialSize/twoSampleSurvivalNis": {
+  "name": "twoSampleSurvivalNis",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/table/unique": {
+  "name": "unique",
+  "options": [],
+  "nullable": []
+ },
+ "numerics/integrate/uniroot": {
+  "name": "uniroot",
+  "options": [
+   "tol",
+   "maxiter",
+   "extendInt",
+   "fLower",
+   "fUpper"
+  ],
+  "nullable": []
+ },
+ "htest/rocVar/varRoc": {
+  "name": "varRoc",
+  "options": [
+   "method",
+   "partialAuc",
+   "focus",
+   "correct",
+   "bootN",
+   "bootStratified"
+  ],
+  "nullable": []
+ },
+ "htest/varTest/varTest": {
+  "name": "varTest",
+  "options": [
+   "ratio",
+   "alternative",
+   "confLevel",
+   "naAction",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "descriptive/basic/variance": {
+  "name": "variance",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "multivariate/princomp/varimax": {
+  "name": "varimax",
+  "options": [
+   "normalize",
+   "eps"
+  ],
+  "nullable": []
+ },
+ "meta/vcalc/vcalc": {
+  "name": "vcalc",
+  "options": [
+   "cluster",
+   "subgroup",
+   "obs",
+   "type",
+   "time1",
+   "time2",
+   "grp1",
+   "grp2",
+   "w1",
+   "w2",
+   "rho",
+   "phi",
+   "checkpd",
+   "rvars"
+  ],
+  "nullable": []
+ },
+ "models/sandwich/vcovCL": {
+  "name": "vcovCL",
+  "options": [
+   "cluster",
+   "type",
+   "cadjust",
+   "multi0",
+   "fix",
+   "sandwich"
+  ],
+  "nullable": []
+ },
+ "models/sandwich/vcovHC": {
+  "name": "vcovHC",
+  "options": [
+   "type",
+   "omega",
+   "sandwich"
+  ],
+  "nullable": []
+ },
+ "causal/weightit/weightSummary": {
+  "name": "weightSummary",
+  "options": [],
+  "nullable": []
+ },
+ "descriptive/basic/weightedMean": {
+  "name": "weightedMean",
+  "options": [
+   "naRm"
+  ],
+  "nullable": []
+ },
+ "causal/weightit/weightit": {
+  "name": "weightit",
+  "options": [
+   "method",
+   "levels",
+   "link",
+   "estimand",
+   "stabilize"
+  ],
+  "nullable": []
+ },
+ "timeseries/tseries/whiteTest": {
+  "name": "whiteTest",
+  "options": [
+   "lag",
+   "qstar",
+   "q",
+   "range",
+   "type",
+   "scale",
+   "seed"
+  ],
+  "nullable": []
+ },
+ "htest/wilcoxTest/wilcoxTest": {
+  "name": "wilcoxTest",
+  "options": [
+   "alternative",
+   "mu",
+   "paired",
+   "exact",
+   "correct",
+   "confInt",
+   "confLevel",
+   "tolRoot",
+   "digitsRank",
+   "naAction",
+   "levels"
+  ],
+  "nullable": [
+   "exact"
+  ]
+ },
+ "htest/tostExtra/wilcoxTOST": {
+  "name": "wilcoxTOST",
+  "options": [
+   "eqb",
+   "lowEqbound",
+   "highEqbound",
+   "hypothesis",
+   "paired",
+   "ses",
+   "alpha",
+   "mu",
+   "digitsRank"
+  ],
+  "nullable": []
+ },
+ "htest/williams/williamsTest": {
+  "name": "williamsTest",
+  "options": [
+   "alternative",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "models/bradleyterry/worstErrors": {
+  "name": "worstErrors",
+  "options": [],
+  "nullable": []
+ },
+ "htest/webPower/wpCorrelation": {
+  "name": "wpCorrelation",
+  "options": [
+   "n",
+   "r",
+   "power",
+   "p",
+   "rho0",
+   "alpha",
+   "alternative"
+  ],
+  "nullable": [
+   "n",
+   "r",
+   "power",
+   "alpha"
+  ]
+ },
+ "htest/webPower/wpRmanova": {
+  "name": "wpRmanova",
+  "options": [
+   "n",
+   "ng",
+   "nm",
+   "f",
+   "nscor",
+   "alpha",
+   "power",
+   "type"
+  ],
+  "nullable": [
+   "n",
+   "f",
+   "power"
+  ]
+ },
+ "descriptive/xtabs/xtabs": {
+  "name": "xtabs",
+  "options": [
+   "weights",
+   "addNA",
+   "dropUnusedLevels",
+   "levels"
+  ],
+  "nullable": []
+ },
+ "descriptive/powerTransform/yjPower": {
+  "name": "yjPower",
+  "options": [],
+  "nullable": []
+ },
+ "htest/aov/zTest": {
+  "name": "zTest",
+  "options": [
+   "sigmaX",
+   "sigmaY",
+   "mu",
+   "alternative",
+   "confLevel"
+  ],
+  "nullable": []
+ }
+}
